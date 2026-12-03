@@ -1,0 +1,12 @@
+openai
+python-dotenv
+pymupdf
+chromadb
+langchain
+langchain-openai
+langchain-text-splitters
+langgraph
+streamlit
+pandas
+pydantic
+pytest
