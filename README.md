@@ -254,3 +254,20 @@ API credentials, copyrighted research documents, and locally generated vector da
 **In development — Phase 1: Document Ingestion Complete**
 
 The initial document ingestion pipeline has been successfully implemented and validated. The next development phase focuses on semantic retrieval and establishing a traditional RAG baseline.
+
+## Phase 2: Corpus ingestion (parsing, chunking, storage)
+
+**Goal:** Turn the local PDF corpus into searchable text and cached structured storage that both the baseline RAG (condition A) and the agent (condition C) use.
+
+**Scope change from the proposal:** The corpus is a fixed set of 20-30 PDFs I collected myself, so the agent's search tool queries this local corpus instead of live literature APIs. The agent extracts a broader set of study characteristics (sample size, age range, sample type, diagnostic method, masking measure, and female/male counts when reported), because not every paper reports a sex/gender breakdown. Papers without one serve as "not found" test cases.
+
+**Pipeline**
+1. Parse each PDF into text with PyMuPDF. pdfplumber is the second parser the agent can retry with when a table fails.
+2. Split the text into chunks with metadata (paper ID, section, page).
+3. Embed the chunks with a small local sentence-transformers model and store them in ChromaDB.
+4. Cache parsed text and the paper manifest in SQLite so nothing is re-parsed or re-paid for.
+
+**Design decisions**
+- 5 papers are held out and not used during development, only for the final evaluation.
+- Development starts on 3 papers (one with counts in the text, one with counts only in a table, one with no breakdown) before widening to the full corpus.
+
