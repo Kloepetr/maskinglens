@@ -39,8 +39,9 @@ def embed_query(query):
     return response.data[0].embedding
 
 
-# 3. Retrieve relevant research passages
-def retrieve(query, top_k=TOP_K):
+# 3. Retrieval with options added when no source is found. ChromaDB is impelemtnted to resitrct searches to chunk belonging to each PDF.
+
+def retrieve(query, top_k=TOP_K, source=None):
 
     query = query.strip()
 
@@ -58,16 +59,34 @@ def retrieve(query, top_k=TOP_K):
     if collection.metadata.get("embedding_model") != EMBEDDING_MODEL:
         raise ValueError("Embedding model does not match database.")
 
+    # Create optional metadata filter
+    where_filter = None
+
+    if source:
+        where_filter = {"source": source}
+
+        matching_ids = collection.get(
+            where=where_filter,
+            include=[]
+        )["ids"]
+
+        available_chunks = len(matching_ids)
+
+    else:
+        available_chunks = collection.count()
+
+    if available_chunks == 0:
+        return []
+
+    # Convert question into an embedding
     query_embedding = embed_query(query)
 
+    # Search the vector database
     results = collection.query(
         query_embeddings=[query_embedding],
-        n_results=min(top_k, collection.count()),
-        include=[
-            "documents",
-            "metadatas",
-            "distances"
-        ]
+        n_results=min(top_k, available_chunks),
+        where=where_filter,
+        include=["documents", "metadatas", "distances"]
     )
 
     passages = []
