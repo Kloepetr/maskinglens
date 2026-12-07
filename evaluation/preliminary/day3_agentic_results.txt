@@ -1,0 +1,525 @@
+(.venv-mask) kloepetr@Kloes-MacBook-Air-3 maskinglens % python -m py_compile agent.py
+python agent.py
+============================================================
+MaskingLens: Agentic RAG
+============================================================
+Language model: gpt-6-luna
+Retrieval Top-K: 5
+Maximum retries: 3
+
+Enter a research question (or 'exit'): Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+
+[AGENT] Retrieving evidence...
+Query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+Source filter: All papers
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 5
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence does not provide Wicherkiewicz et al.'s actual study findings; the excerpt only describes the study's focus and defines masking. Wurth et al. is represented by a partial result about diagnosis agreement and diagnosis liking, but not enough of its masking results to support a comparison. The studies' masking findings, including relevant numerical results and conclusions, are therefore missing.
+Suggested query: Wicherkiewicz et al. ADHD social camouflaging study results findings masking strategies sample numerical results; compare with Wurth et al. 2025 ADHD masking prevalence results associations
+Suggested source: Wicherkiewicz_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+New query: Wicherkiewicz et al. ADHD social camouflaging study results findings masking strategies sample numerical results; compare with Wurth et al. 2025 ADHD masking prevalence results associations
+Target source: Wicherkiewicz_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wicherkiewicz et al. ADHD social camouflaging study results findings masking strategies sample numerical results; compare with Wurth et al. 2025 ADHD masking prevalence results associations
+Source filter: Wicherkiewicz_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 4
+Total unique chunks: 9
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The passages provide some context and partial findings, but not enough actual results for a reliable comparison. Wicherkiewiczet al.’s abstract is truncated before the full findings, including the association with depression and numerical results. For Wurth et al., the retrieved passages do not report the study’s actual ADHD masking results, such as prevalence or relevant associations.
+Suggested query: Wurth et al. 2025 results ADHD masking prevalence scores associations findings results section
+Suggested source: Wurth_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Wicherkiewicz et al. ADHD social camouflaging study results findings masking strategies sample numerical results; compare with Wurth et al. 2025 ADHD masking prevalence results associations
+New query: Wurth et al. 2025 results ADHD masking prevalence scores associations findings results section
+Target source: Wurth_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wurth et al. 2025 results ADHD masking prevalence scores associations findings results section
+Source filter: Wurth_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 3
+Total unique chunks: 12
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence gives only a partial Wicherkiewicz et al. result: a negative association between camouflaging and life satisfaction, but not the complete findings, including its relationship with depressive symptoms or numerical statistics. Wurth et al. findings are represented for masking prevalence by context and some group differences, but the available excerpts do not provide the full results needed for a balanced comparison.
+Suggested query: Wicherkiewicz et al. results section tables regression coefficients correlations social camouflaging depression PHQ-9 life satisfaction SWLS; full numerical findings
+Suggested source: Wicherkiewicz_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Wurth et al. 2025 results ADHD masking prevalence scores associations findings results section
+New query: Wicherkiewicz et al. results section tables regression coefficients correlations social camouflaging depression PHQ-9 life satisfaction SWLS; full numerical findings
+Target source: Wicherkiewicz_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wicherkiewicz et al. results section tables regression coefficients correlations social camouflaging depression PHQ-9 life satisfaction SWLS; full numerical findings
+Source filter: Wicherkiewicz_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 3
+Total unique chunks: 15
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: True
+Missing information: 
+Suggested query: 
+Suggested source: None
+[AGENT] Sufficient evidence found.
+
+[AGENT] Generating final research answer...
+
+============================================================
+AGENTIC RESEARCH ANSWER
+============================================================
+The studies address different aspects of ADHD masking, so their findings are complementary rather than directly comparable.
+
+- **Wicherkiewicz et al.** studied 329 Polish women with ADHD. They found that greater social camouflaging was associated with **lower life satisfaction** and **more depressive symptoms**, even after accounting for other factors in their analyses. [7][14][15] This is a women-specific finding, but it comes from one study of Polish women.
+
+- **Wurth et al.** surveyed young adults aged 18–35 in three groups: ADHD, autism, and both diagnoses; 79% of the overall sample were female. [2] Across participants with ADHD and/or autism, masking was commonly reported at school or work (83% scored at least 4.0) and within the family (57%); fewer reported masking around neurodivergent peers (21%). These percentages are **not ADHD-only estimates**. [10][11] In comparisons between diagnostic groups, school/work and family masking did not differ significantly; the autism group reported more masking around neurodivergent peers than the ADHD group. [12]
+
+**Key difference:** Wicherkiewicz et al. focused on the relationship between camouflaging and well-being in women with ADHD, while Wurth et al. examined masking across settings and diagnostic groups. The evidence provided does not include Wurth et al.’s actual findings on how masking related toquality of life, so that outcome cannot be compared with Wicherkiewicz et al.’s findings.
+
+============================================================
+SEARCH HISTORY
+============================================================
+
+Search 1
+Query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+Source: All papers
+Retrieved: 5
+New unique chunks: 5
+
+Search 2
+Query: Wicherkiewicz et al. ADHD social camouflaging study results findings masking strategies sample numerical results; compare with Wurth et al. 2025 ADHD masking prevalence results associations
+Source: Wicherkiewicz_et_al.pdf
+Retrieved: 5
+New unique chunks: 4
+
+Search 3
+Query: Wurth et al. 2025 results ADHD masking prevalence scores associations findings results section
+Source: Wurth_et_al.pdf
+Retrieved: 5
+New unique chunks: 3
+
+Search 4
+Query: Wicherkiewicz et al. results section tables regression coefficients correlations social camouflaging depression PHQ-9 life satisfaction SWLS; full numerical findings
+Source: Wicherkiewicz_et_al.pdf
+Retrieved: 5
+New unique chunks: 3
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.7023
+[2] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.7680
+[3] Wurth_et_al.pdf | PDF Page 2 | Distance: 0.7722
+[4] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.7787
+[5] Wurth_et_al.pdf | PDF Page 7 | Distance: 0.7795
+[6] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.6021
+[7] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.6722
+[8] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.6752
+[9] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.6767
+[10] Wurth_et_al.pdf | PDF Page 4 | Distance: 0.6619
+[11] Wurth_et_al.pdf | PDF Page 4 | Distance: 0.7214
+[12] Wurth_et_al.pdf | PDF Page 5 | Distance: 0.7402
+[13] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.7514
+[14] Wicherkiewicz_et_al.pdf | PDF Page 4 | Distance: 0.7794
+[15] Wicherkiewicz_et_al.pdf | PDF Page 4 | Distance: 0.8416
+
+============================================================
+FINAL EVIDENCE ASSESSMENT
+============================================================
+Sufficient: True
+Missing information: None reported
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+retrieval_calls: 4
+generation_calls: 5
+retries: 3
+chunks_retrieved: 20
+unique_chunks: 15
+total_time: 20.71
+input_tokens: 14727
+output_tokens: 2381
+total_tokens: 17108
+
+Enter a research question (or 'exit'): How many participants were included in the Wicherkiewicz et al. study?
+
+[AGENT] Retrieving evidence...
+Query: How many participants were included in the Wicherkiewicz et al. study?
+Source filter: All papers
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 5
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: True
+Missing information: 
+Suggested query: 
+Suggested source: None
+[AGENT] Sufficient evidence found.
+
+[AGENT] Generating final research answer...
+
+============================================================
+AGENTIC RESEARCH ANSWER
+============================================================
+The study included 329 Polish women in the final analysis [2].
+
+============================================================
+SEARCH HISTORY
+============================================================
+
+Search 1
+Query: How many participants were included in the Wicherkiewicz et al. study?
+Source: All papers
+Retrieved: 5
+New unique chunks: 5
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Ai_et_al.pdf | PDF Page 4 | Distance: 0.9969
+[2] Wicherkiewicz_et_al.pdf | PDF Page 3 | Distance: 1.0195
+[3] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 1.0208
+[4] Wicherkiewicz_et_al.pdf | PDF Page 3 | Distance: 1.0689
+[5] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 1.1042
+
+============================================================
+FINAL EVIDENCE ASSESSMENT
+============================================================
+Sufficient: True
+Missing information: None reported
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+retrieval_calls: 1
+generation_calls: 2
+retries: 0
+chunks_retrieved: 5
+unique_chunks: 5
+total_time: 2.362
+input_tokens: 2789
+output_tokens: 75
+total_tokens: 2864
+
+Enter a research question (or 'exit'): What percentage of women with ADHD worldwide engage in masking?
+
+[AGENT] Retrieving evidence...
+Query: What percentage of women with ADHD worldwide engage in masking?
+Source filter: All papers
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 5
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The retrieved passages do not report a percentage of women with ADHD who engage in masking. They describe masking and its possible effects, but do not provide prevalence findings or evidence from a representative worldwide population. A study-specific sample estimate, if reported, would not by itself establish a worldwide percentage.
+Suggested query: In Wicherkiewicz et al., what were the study sample size and numerical findings on the proportion or prevalence of women with ADHDwho reported social camouflaging or masking?
+Suggested source: Wicherkiewicz_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: What percentage of women with ADHD worldwide engage in masking?
+New query: In Wicherkiewicz et al., what were the study sample size and numerical findings on the proportion or prevalence of women with ADHD who reported social camouflaging or masking?
+Target source: Wicherkiewicz_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: In Wicherkiewicz et al., what were the study sample size and numerical findings on the proportion or prevalence of women with ADHD who reported social camouflaging or masking?
+Source filter: Wicherkiewicz_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 2
+Total unique chunks: 7
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence describes a study of 329 women with ADHD in Poland and discusses associations with camouflaging, but provides no percentage of participants who masked. A single-country study also cannot establish a worldwide percentage.
+Suggested query: In Wurth et al., what were the study population and numerical findings on the proportion of women with ADHD who reported masking or camouflaging?
+Suggested source: Wurth_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: In Wicherkiewicz et al., what were the study sample size and numerical findings on the proportion or prevalence of women with ADHD who reported social camouflaging or masking?
+New query: In Wurth et al., what were the study population and numerical findings on the proportion of women with ADHD who reported masking or camouflaging?
+Target source: Wurth_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: In Wurth et al., what were the study population and numerical findings on the proportion of women with ADHD who reported masking or camouflaging?
+Source filter: Wurth_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 12
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence does not establish a worldwide percentage. The available studies concern specific or self-selected samples, and the retrieved passages provide no global prevalence estimate or clear proportion of women with ADHD who mask. Wicherkiewicz et al. studied Polish women, while Wurth et al. studied a mixed-gender young-adult sample and the retrieved findings are not specific to women.
+Suggested query: In Ai et al., identify the study population and report any numerical findings on the proportion or prevalence of women with ADHD who engage in masking or camouflaging; clarify whether the sample supports a worldwide estimate.
+Suggested source: Ai_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: In Wurth et al., what were the study population and numerical findings on the proportion of women with ADHD who reported masking orcamouflaging?
+New query: In Ai et al., identify the study population and report any numerical findings on the proportion or prevalence of women with ADHD who engage in masking or camouflaging; clarify whether the sample supports a worldwide estimate.
+Target source: Ai_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: In Ai et al., identify the study population and report any numerical findings on the proportion or prevalence of women with ADHD who engage in masking or camouflaging; clarify whether the sample supports a worldwide estimate.
+Source filter: Ai_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 17
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence does not establish a worldwide percentage. The Polish study included 329 women with ADHD but the retrieved passages provide no proportion who mask; the larger Wurth study is not a worldwide representative sample, and its retrieved findings do not give female-specific masking rates. Ai et al. studied a U.S. general-population sample, not women with diagnosed ADHD as the target population.
+Suggested query: In Wurth et al., find the exact numerical masking results in the Results, tables, or supplements, including whether endorsement rates are reported separately for women with ADHD; report the measure, denominator, and percentages.
+Suggested source: Wurth_et_al.pdf
+[AGENT] Maximum retries reached.
+
+[AGENT] Generating final research answer...
+
+============================================================
+AGENTIC RESEARCH ANSWER
+============================================================
+The evidence does **not establish a worldwide percentage** of women with ADHD who engage in masking. The study focused on 329 Polish women with ADHD and measured social camouflaging, but the provided results do not report the percentage who masked [6]. A separate study included adults with ADHD, 79% of whom were female, but the evidence provided does not give a women-specific masking percentage or show that its sample represents women withADHD worldwide [9][10]. Thus, no reliable global percentage can be given from these sources.
+
+============================================================
+SEARCH HISTORY
+============================================================
+
+Search 1
+Query: What percentage of women with ADHD worldwide engage in masking?
+Source: All papers
+Retrieved: 5
+New unique chunks: 5
+
+Search 2
+Query: In Wicherkiewicz et al., what were the study sample size and numerical findings on the proportion or prevalence of women with ADHD who reported social camouflaging or masking?
+Source: Wicherkiewicz_et_al.pdf
+Retrieved: 5
+New unique chunks: 2
+
+Search 3
+Query: In Wurth et al., what were the study population and numerical findings on the proportion of women with ADHD who reported masking or camouflaging?
+Source: Wurth_et_al.pdf
+Retrieved: 5
+New unique chunks: 5
+
+Search 4
+Query: In Ai et al., identify the study population and report any numerical findings on the proportion or prevalence of women with ADHD who engage in masking or camouflaging; clarify whether the sample supports a worldwide estimate.
+Source: Ai_et_al.pdf
+Retrieved: 5
+New unique chunks: 5
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.6217
+[2] Wicherkiewicz_et_al.pdf | PDF Page 8 | Distance: 0.7133
+[3] Wurth_et_al.pdf | PDF Page 2 | Distance: 0.7201
+[4] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.7418
+[5] Wicherkiewicz_et_al.pdf | PDF Page 8 | Distance: 0.7462
+[6] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.5218
+[7] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.5289
+[8] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.7001
+[9] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.7320
+[10] Wurth_et_al.pdf | PDF Page 3 | Distance: 0.7424
+[11] Wurth_et_al.pdf | PDF Page 7 | Distance: 0.7775
+[12] Wurth_et_al.pdf | PDF Page 4 | Distance: 0.7799
+[13] Ai_et_al.pdf | PDF Page 4 | Distance: 0.7150
+[14] Ai_et_al.pdf | PDF Page 1 | Distance: 0.7372
+[15] Ai_et_al.pdf | PDF Page 15 | Distance: 0.7480
+[16] Ai_et_al.pdf | PDF Page 8 | Distance: 0.7695
+[17] Ai_et_al.pdf | PDF Page 8 | Distance: 0.7750
+
+============================================================
+FINAL EVIDENCE ASSESSMENT
+============================================================
+Sufficient: False
+Missing information: The evidence does not establish a worldwide percentage. The Polish study included 329 women with ADHD but the retrieved passages provide no proportion who mask; the larger Wurth study is not a worldwide representative sample, and its retrieved findings do not give female-specific masking rates. Ai et al. studied a U.S. general-population sample, not women with diagnosed ADHD as the target population.
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+retrieval_calls: 4
+generation_calls: 5
+retries: 3
+chunks_retrieved: 20
+unique_chunks: 17
+total_time: 16.849
+input_tokens: 14430
+output_tokens: 1923
+total_tokens: 16353
+
+Enter a research question (or 'exit'): What chunk size and distance metric does MaskingLens use?
+
+[AGENT] Retrieving evidence...
+Query: What chunk size and distance metric does MaskingLens use?
+Source filter: All papers
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 5
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The retrieved passages do not describe MaskingLens retrieval settings, including its chunk size or distance metric. The available research papers concern ADHD masking rather than the system’s implementation.
+Suggested query: 
+Suggested source: None
+[AGENT] No useful additional search.
+
+[AGENT] Generating final research answer...
+
+============================================================
+AGENTIC RESEARCH ANSWER
+============================================================
+The evidence provided does not specify a chunk size or distance metric. It describes masking measures and findings, but contains no information about chunking or distance calculations [1]–[5].
+
+============================================================
+SEARCH HISTORY
+============================================================
+
+Search 1
+Query: What chunk size and distance metric does MaskingLens use?
+Source: All papers
+Retrieved: 5
+New unique chunks: 5
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Wurth_et_al.pdf | PDF Page 3 | Distance: 1.3790
+[2] Wurth_et_al.pdf | PDF Page 4 | Distance: 1.4134
+[3] Wurth_et_al.pdf | PDF Page 5 | Distance: 1.4473
+[4] Wurth_et_al.pdf | PDF Page 6 | Distance: 1.4611
+[5] Wurth_et_al.pdf | PDF Page 4 | Distance: 1.4648
+
+============================================================
+FINAL EVIDENCE ASSESSMENT
+============================================================
+Sufficient: False
+Missing information: The retrieved passages do not describe MaskingLens retrieval settings, including its chunk size or distance metric. The available research papers concern ADHD masking rather than the system’s implementation.
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+retrieval_calls: 1
+generation_calls: 2
+retries: 0
+chunks_retrieved: 5
+unique_chunks: 5
+total_time: 3.276
+input_tokens: 2758
+output_tokens: 262
+total_tokens: 3020
+
+Enter a research question (or 'exit'): What are the psychological consequences of masking among women with ADHD?
+
+[AGENT] Retrieving evidence...
+Query: What are the psychological consequences of masking among women with ADHD?
+Source filter: All papers
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 5
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence suggests a psychological cost of masking, but it does not report the study’s actual findings about which psychological outcomes were associated with masking, the direction or strength of those associations, or supporting numerical results. The other retrieved passages are background rather than findings about women with ADHD.
+Suggested query: In Wicherkiewicz et al., what actual results link social camouflaging or masking to psychological well-being among women with ADHD? Retrieve the outcome measures, direction and strength of associations, and any numerical findings.
+Suggested source: Wicherkiewicz_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: What are the psychological consequences of masking among women with ADHD?
+New query: In Wicherkiewicz et al., what actual results link social camouflaging or masking to psychological well-being among women with ADHD? Retrieve the outcome measures, direction and strength of associations, and any numerical findings.
+Target source: Wicherkiewicz_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: In Wicherkiewicz et al., what actual results link social camouflaging or masking to psychological well-being among women with ADHD? Retrievethe outcome measures, direction and strength of associations, and any numerical findings.
+Source filter: Wicherkiewicz_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 10
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: True
+Missing information: 
+Suggested query: 
+Suggested source: None
+[AGENT] Sufficient evidence found.
+
+[AGENT] Generating final research answer...
+
+============================================================
+AGENTIC RESEARCH ANSWER
+============================================================
+Among the evidence provided, the clearest finding is that **greater social camouflaging was associated with lower life satisfaction and more depressive symptoms** in a study of 329 Polish women with ADHD. The associations remained after controlling for demographic variables, but the study was cross-sectional, so it cannot show that masking caused these outcomes. [6][8]
+
+The authors describe these results as suggesting a psychological cost to efforts to hide ADHD symptoms and meet social expectations. [1][6] However, the evidence does not establish whether masking causes distress, whether distress leads to more masking, or how masking relates to other psychological outcomes over time. The study also relied on self-reports and participants’ self-reported ADHD diagnoses, and its sample was largely highly educated and from big cities, which limits how broadly its findings can be applied. [4]
+
+Evidence about masking’s mental-health costs in autism should not be treated as evidence about women with ADHD; the ADHD-specific findings here arelimited to associations with life satisfaction and depressive symptoms. [2][5]
+
+============================================================
+SEARCH HISTORY
+============================================================
+
+Search 1
+Query: What are the psychological consequences of masking among women with ADHD?
+Source: All papers
+Retrieved: 5
+New unique chunks: 5
+
+Search 2
+Query: In Wicherkiewicz et al., what actual results link social camouflaging or masking to psychological well-being among women with ADHD? Retrievethe outcome measures, direction and strength of associations, and any numerical findings.
+Source: Wicherkiewicz_et_al.pdf
+Retrieved: 5
+New unique chunks: 5
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Wicherkiewicz_et_al.pdf | PDF Page 8 | Distance: 0.6146
+[2] Wurth_et_al.pdf | PDF Page 2 | Distance: 0.6563
+[3] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.6840
+[4] Wicherkiewicz_et_al.pdf | PDF Page 6 | Distance: 0.6881
+[5] Wurth_et_al.pdf | PDF Page 2 | Distance: 0.6908
+[6] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.4571
+[7] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.4605
+[8] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.4608
+[9] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.5671
+[10] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.5976
+
+============================================================
+FINAL EVIDENCE ASSESSMENT
+============================================================
+Sufficient: True
+Missing information: None reported
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+retrieval_calls: 2
+generation_calls: 3
+retries: 1
+chunks_retrieved: 10
+unique_chunks: 10
+total_time: 8.911
+input_tokens: 6351
+output_tokens: 1037
+total_tokens: 7388

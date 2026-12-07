@@ -1,0 +1,97 @@
+Enter a research question (or 'exit'): What percentage of women with ADHD worldwide engage in masking?
+
+Retrieving evidence and generating answer...
+
+============================================================
+RESEARCH ANSWER
+============================================================
+The evidence provided does **not** establish what percentage of women with ADHD worldwide engage in masking. It describes masking as strategies used to hide, mask, or compensate for ADHD symptoms in social situations [1], and reports that women with ADHD may experience costs from masking [2]. But it gives no worldwide prevalence estimate or percentage. The evidence therefore cannot answer the question.
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.6219
+[2] Wicherkiewicz_et_al.pdf | PDF Page 8 | Distance: 0.7134
+[3] Wurth_et_al.pdf | PDF Page 2 | Distance: 0.7202
+[4] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.7420
+[5] Wicherkiewicz_et_al.pdf | PDF Page 8 | Distance: 0.7464
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+retrieval_calls: 1
+generation_calls: 1
+chunks_retrieved: 5
+retrieval_time: 2.39
+generation_time: 2.322
+total_time: 4.712
+input_tokens: 1239
+output_tokens: 122
+total_tokens: 1361
+
+Enter a research question (or 'exit'): What chunk size and distance metric does MaskingLens use?
+
+Retrieving evidence and generating answer...
+
+============================================================
+RESEARCH ANSWER
+============================================================
+The provided evidence does not specify MaskingLens’s chunk size or distance metric. It describes masking measures and statistical analyses in a research study, but gives no information about MaskingLens’s retrieval settings [1–5].
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Wurth_et_al.pdf | PDF Page 3 | Distance: 1.3790
+[2] Wurth_et_al.pdf | PDF Page 4 | Distance: 1.4134
+[3] Wurth_et_al.pdf | PDF Page 5 | Distance: 1.4473
+[4] Wurth_et_al.pdf | PDF Page 6 | Distance: 1.4611
+[5] Wurth_et_al.pdf | PDF Page 4 | Distance: 1.4648
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+retrieval_calls: 1
+generation_calls: 1
+chunks_retrieved: 5
+retrieval_time: 0.869
+generation_time: 1.477
+total_time: 2.346
+input_tokens: 1278
+output_tokens: 104
+total_tokens: 1382
+
+Enter a research question (or 'exit'): Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+
+Retrieving evidence and generating answer...
+
+============================================================
+RESEARCH ANSWER
+============================================================
+The evidence supports only a **limited comparison**:
+
+- **Wicherkiewicz et al.** frame masking as *social camouflaging* in women with ADHD: behaviors and strategies used to hide, mask, or compensate for ADHD symptoms in social situations. The excerpt describes the study’s focus, but provides no results about how often women masked or what effects masking had. [4]
+- **Wurth et al.** studied young adults aged 18–35 across ADHD, autism, and combined-diagnosis groups; 79% of the overall sample were female. Theirfindings describe masking as relatively common among people with ADHD and as a dynamic, context-sensitive process. The excerpt does not give ADHD-specific prevalence estimates or women-only results. [2][5]
+
+So, both sources address masking in ADHD, but the available excerpts differ in what they establish: Wicherkiewicz et al. provide a women-focused definition and research focus, while Wurth et al. provide a broad finding from a mixed-diagnosis adult sample. The evidence here is insufficient to compare their detailed findings, or to conclude how masking differs specifically for women with ADHD. [2][4][5]
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.7026
+[2] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.7682
+[3] Wurth_et_al.pdf | PDF Page 2 | Distance: 0.7724
+[4] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.7790
+[5] Wurth_et_al.pdf | PDF Page 7 | Distance: 0.7797
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+retrieval_calls: 1
+generation_calls: 1
+chunks_retrieved: 5
+retrieval_time: 3.701
+generation_time: 3.555
+total_time: 7.256
+input_tokens: 1315
+output_tokens: 478
+total_tokens: 1793
