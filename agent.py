@@ -208,6 +208,12 @@ Assess whether the evidence is sufficient.
 
 If evidence is missing, propose a targeted search
 that has not already been attempted.
+
+Return your assessment as a valid JSON object.
+Include exactly these four fields:
+sufficient, missing_information, next_query, next_source.
+
+Do not include Markdown or any text outside the JSON object.
 """
 
     response = client.responses.create(
@@ -252,5 +258,289 @@ that has not already been attempted.
         )
     }
 
+#Conditional Routing, the program needs to know how to execute the next decision. It will only generate answer if there is evidence, and the evidence is sufficient.
+# It will only generate answer if the next query is empty, the retry limit has reached, and this search has been attempted. 
+def route_after_assessment(state: AgentState):
+
+    # Condition 1: Enough evidence
+    if state["sufficient"]:
+        print("[AGENT] Sufficient evidence found.")
+        return "generate"
+
+    # Condition 2: Maximum retries reached
+    if state["retries"] >= MAX_RETRIES:
+        print("[AGENT] Maximum retries reached.")
+        return "generate"
+
+    # Condition 3: No useful additional query
+    if not state["next_query"]:
+        print("[AGENT] No useful additional search.")
+        return "generate"
+
+    # Condition 4: Prevent repeated searches
+    for previous in state["search_history"]:
+
+        same_query = (
+            previous["query"].strip().casefold()
+            == state["next_query"].strip().casefold()
+        )
+
+        same_source = (
+            previous["source"] == state["next_source"]
+        )
+
+        if same_query and same_source:
+            print("[AGENT] Search already attempted.")
+            return "generate"
+
+    # Otherwise, perform another search
+    print("[AGENT] Additional evidence needed.")
+    return "refine"
+
+#refining node after assessment will update the agent state so new retrievals use new search parameters.
+def refine_node(state: AgentState):
+
+    print("\n[AGENT] Refining search query...")
+
+    print(f"Previous query: {state['current_query']}")
+    print(f"New query: {state['next_query']}")
+    print(f"Target source: {state['next_source']}")
+
+    return {
+        "current_query": state["next_query"],
+        "source_filter": state["next_source"],
+        "retries": state["retries"] + 1
+    }
+
+#generate nodes for final answer 
+
+def generate_node(state: AgentState):
+
+    print("\n[AGENT] Generating final research answer...")
+
+    result = generate_answer(
+        state["question"],
+        state["passages"]
+    )
+
+    return {
+        "answer": result["answer"],
+
+        "generation_calls": (
+            state["generation_calls"] + 1
+        ),
+
+        "input_tokens": (
+            state["input_tokens"]
+            + (result["input_tokens"] or 0)
+        ),
+
+        "output_tokens": (
+            state["output_tokens"]
+            + (result["output_tokens"] or 0)
+        ),
+
+        "total_tokens": (
+            state["total_tokens"]
+            + (result["total_tokens"] or 0)
+        )
+    }
+
+
+#langchain portion, connecting refine answer and answer being generated
+def build_agent():
+
+    workflow = StateGraph(AgentState)
+
+    # Register workflow nodes
+    workflow.add_node("retrieve", retrieve_node)
+    workflow.add_node("assess", assess_node)
+    workflow.add_node("refine", refine_node)
+    workflow.add_node("generate", generate_node)
+
+    # Initial workflow
+    workflow.add_edge(START, "retrieve")
+    workflow.add_edge("retrieve", "assess")
+
+    # Conditional decision-making
+    workflow.add_conditional_edges(
+        "assess",
+        route_after_assessment,
+        {
+            "refine": "refine",
+            "generate": "generate"
+        }
+    )
+
+    # Adaptive retrieval loop
+    workflow.add_edge("refine", "retrieve")
+
+    # Finish after generating the answer
+    workflow.add_edge("generate", END)
+
+    return workflow.compile()
+
+
+agent = build_agent()
+
+
+#agent execution
+def agentic_rag(question):
+
+    question = question.strip()
+
+    if not question:
+        raise ValueError("Question cannot be empty.")
+
+    start_time = time.perf_counter()
+
+    initial_state = {
+        "question": question,
+        "current_query": question,
+        "source_filter": None,
+
+        "passages": [],
+        "search_history": [],
+
+        "sufficient": False,
+        "missing_information": "",
+
+        "next_query": "",
+        "next_source": None,
+
+        "retries": 0,
+        "answer": "",
+
+        "retrieval_calls": 0,
+        "generation_calls": 0,
+
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0
+    }
+
+    result = agent.invoke(
+        initial_state,
+        config={
+            "recursion_limit": 3 * MAX_RETRIES + 10
+        }
+    )
+
+    total_time = time.perf_counter() - start_time
+
+    return {
+        "question": question,
+        "answer": result["answer"],
+        "passages": result["passages"],
+        "search_history": result["search_history"],
+        "sufficient": result["sufficient"],
+        "missing_information": result["missing_information"],
+
+        "metrics": {
+            "retrieval_calls": result["retrieval_calls"],
+            "generation_calls": result["generation_calls"],
+            "retries": result["retries"],
+            "chunks_retrieved": sum(
+                search["chunks_retrieved"]
+                for search in result["search_history"]
+            ),
+            "unique_chunks": len(result["passages"]),
+            "total_time": round(total_time, 3),
+            "input_tokens": result["input_tokens"],
+            "output_tokens": result["output_tokens"],
+            "total_tokens": result["total_tokens"]
+        }
+    }
+
+#agent execution and search history (see how agent is making the search decisions)
+
+def display_agent_result(result):
+
+    print("\n" + "=" * 60)
+    print("AGENTIC RESEARCH ANSWER")
+    print("=" * 60)
+
+    print(result["answer"])
+
+    print("\n" + "=" * 60)
+    print("SEARCH HISTORY")
+    print("=" * 60)
+
+    for i, search in enumerate(
+        result["search_history"], start=1
+    ):
+
+        print(f"\nSearch {i}")
+        print(f"Query: {search['query']}")
+        print(f"Source: {search['source'] or 'All papers'}")
+        print(f"Retrieved: {search['chunks_retrieved']}")
+        print(f"New unique chunks: {search['new_chunks']}")
+
+    print("\n" + "=" * 60)
+    print("RETRIEVED SOURCES")
+    print("=" * 60)
+
+    for i, passage in enumerate(
+        result["passages"], start=1
+    ):
+
+        print(
+            f"[{i}] {passage['source']} | "
+            f"PDF Page {passage['page']} | "
+            f"Distance: {passage['distance']:.4f}"
+        )
+
+    print("\n" + "=" * 60)
+    print("FINAL EVIDENCE ASSESSMENT")
+    print("=" * 60)
+
+    print(f"Sufficient: {result['sufficient']}")
+    print(
+        f"Missing information: "
+        f"{result['missing_information'] or 'None reported'}"
+    )
+
+    print("\n" + "=" * 60)
+    print("PERFORMANCE METRICS")
+    print("=" * 60)
+
+    for key, value in result["metrics"].items():
+        print(f"{key}: {value}")
+
+
+#terminal interface
+
+def main():
+
+    print("=" * 60)
+    print("MaskingLens: Agentic RAG")
+    print("=" * 60)
+
+    print(f"Language model: {OPENAI_MODEL}")
+    print(f"Retrieval Top-K: {TOP_K}")
+    print(f"Maximum retries: {MAX_RETRIES}")
+
+    while True:
+
+        question = input(
+            "\nEnter a research question (or 'exit'): "
+        ).strip()
+
+        if question.lower() == "exit":
+            break
+
+        if not question:
+            continue
+
+        try:
+            result = agentic_rag(question)
+            display_agent_result(result)
+
+        except Exception as error:
+            print(f"\nError: {error}")
+
+
+if __name__ == "__main__":
+    main()
 
 #also stepping stopping conditions max retries and top K value to resuce API cost. 
