@@ -224,3 +224,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# MaskingLens project-specific exclusions
+
+# Additional virtual environments
+.venv-1/
+
+# Research papers
+*.pdf
+
+# ChromaDB vector database
+vector_db/
+
+# Detailed evaluation results containing research excerpts
+evaluation/results/*_details.json
+
+# Preliminary experiment logs containing research excerpts
+evaluation/preliminary/*.txt
+
+# macOS system files
+.DS_Store
