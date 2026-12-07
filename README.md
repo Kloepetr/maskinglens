@@ -271,3 +271,11 @@ The initial document ingestion pipeline has been successfully implemented and va
 - 5 papers are held out and not used during development, only for the final evaluation.
 - Development starts on 3 papers (one with counts in the text, one with counts only in a table, one with no breakdown) before widening to the full corpus.
 
+## Phase 3: Implement adaptive agentic RAG workflow using LangGraph
+- Add evidence sufficiency assessment
+- Implement adaptive query refinement
+- Enable source-specific retrieval
+- Accumulate and deduplicate research evidence
+- Implement conditional routing and retry limits
+- Track latency, token usage, and retrieval operations
+- Conduct preliminary functional evaluation
