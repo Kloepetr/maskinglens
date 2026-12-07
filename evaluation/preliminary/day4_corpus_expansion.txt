@@ -1,0 +1,83 @@
+(.venv-mask) kloepetr@Kloes-MacBook-Air-3 maskinglens % python3 -c "from retriever import get_collection; from collections import Counter; c = get_collection(); print('Total chunks:', c.count()); print('Chunks per paper:', Counter(m['source'] for m in c.get(include=['metadatas'])['metadatas']))"
+Total chunks: 2803
+Chunks per paper: Counter({'Hinshaw et al.pdf': 305, 'Hartung et al.pdf': 291, 'Hinshaw-Stier-2008-Stigma-as-related-to-mental-disorders-Annual-Review-of-Clin-Psych.pdf': 246, 'Hobbes et al.pdf': 222, 'Lahey et al.pdf': 178, 'Sandelowski et al.pdf': 167, 'Hull, Patrides et al.pdf': 165,'Hull et al.pdf': 143, 'Ai_et_al.pdf': 133, 'Cage et al.pdf': 121, 'Dean et al.pdf': 112, 'Wurth_et_al.pdf': 96, 'fleischmann et al.pdf': 95, 'Tierney et al.pdf': 89, 'Wicherkiewicz_et_al.pdf': 88, 'Miller et al.pdf': 86, 'may et al.pdf': 82, 'Narrative Review.pdf': 78, 'Fraticelli et al.pdf': 59, 'Chronis-Tuscano et al.pdf': 47})
+(.venv-mask) kloepetr@Kloes-MacBook-Air-3 maskinglens % python3 ingest.py
+==================================================
+MaskingLens: Document Ingestion
+==================================================
+
+Loading: Ai_et_al.pdf
+Total pages: 15
+
+Loading: Cage et al.pdf
+Total pages: 12
+
+Loading: Chronis-Tuscano et al.pdf
+Total pages: 3
+
+Loading: Dean et al.pdf
+Total pages: 12
+
+Loading: Fraticelli et al.pdf
+Total pages: 6
+
+Loading: Hartung et al.pdf
+Total pages: 19
+
+Loading: Hinshaw et al.pdf
+Total pages: 13
+
+Loading: Hinshaw-Stier-2008-Stigma-as-related-to-mental-disorders-Annual-Review-of-Clin-Psych.pdf
+Total pages: 29
+
+Loading: Hobbes et al.pdf
+Total pages: 24
+
+Loading: Hull et al.pdf
+Total pages: 15
+
+Loading: Hull, Patrides et al.pdf
+Total pages: 16
+
+Loading: Lahey et al.pdf
+Total pages: 13
+
+Loading: Miller et al.pdf
+Total pages: 9
+
+Loading: Narrative Review.pdf
+Total pages: 22
+
+Loading: Sandelowski et al.pdf
+Total pages: 8
+
+Loading: Tierney et al.pdf
+Total pages: 11
+
+Loading: Wicherkiewicz_et_al.pdf
+Total pages: 9
+
+Loading: Wurth_et_al.pdf
+Total pages: 10
+
+Loading: fleischmann et al.pdf
+Total pages: 11
+
+Loading: may et al.pdf
+Total pages: 9
+
+Total extracted pages: 266
+Total generated chunks: 2803
+
+Sample chunk:
+1260020research-article2024              ISP0010.1177/00207640241260020International Journal of Social PsychiatryAi et al.
+
+
+                                       E CAMDEN SCHIZOPH
+ 
+Metadata: {'source': 'Ai_et_al.pdf', 'page': 1, 'chunk_index': 0}
+
+Existing chunks: 2803
+New chunks to embed: 0
+
+Total chunks in database: 2803
