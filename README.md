@@ -279,3 +279,13 @@ The initial document ingestion pipeline has been successfully implemented and va
 - Implement conditional routing and retry limits
 - Track latency, token usage, and retrieval operations
 - Conduct preliminary functional evaluation
+
+## Phase 4: Research Verification and Corpus Expansion
+-Citation ID extraction and validation.
+-LLM-based factual claim verification.
+-Numerical accuracy and research population verification.
+-Integration of verification into the LangGraph workflow.
+-Improved evidence sufficiency assessment and early stopping.
+-Adaptive, source-specific query refinement.
+-Expanded research corpus from 3 to 20 documents.
+-Automated comparative evaluation and experimental logging.
