@@ -1,0 +1,629 @@
+Distance: 1.7127
+
+Retrieved text:
+1 3
+
+============================================================
+Result 5
+============================================================
+Source: Hull, Patrides et al.pdf
+Page: 14
+Chunk: 11
+Distance: 1.7127
+
+Retrieved text:
+1 3
+
+Enter a research question (or 'exit'): exit
+(.venv-mask) kloepetr@Kloes-MacBook-Air-3 maskinglens % python3 agent.py 
+============================================================
+MaskingLens: Agentic RAG
+============================================================
+Language model: gpt-6-luna
+Retrieval Top-K: 5
+Maximum retries: 3
+
+Enter a research question (or 'exit'): exit
+c%                                                                      
+(.venv-mask) kloepetr@Kloes-MacBook-Air-3 maskinglens % clear
+(.venv-mask) kloepetr@Kloes-MacBook-Air-3 maskinglens % python3 agent.py 
+============================================================
+MaskingLens: Agentic RAG
+============================================================
+Language model: gpt-6-luna
+Retrieval Top-K: 5
+Maximum retries: 3
+
+Enter a research question (or 'exit'): Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+
+[AGENT] Retrieving evidence...
+Query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+Source filter: All papers
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 5
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The retrieved passages do not provide the actual findings of either requested study. Wurth et al. is represented only by its study objectives, while Wicherkiewicz et al. is mentioned in a narrative review without its study results. A comparison of their findings cannot yet be made.
+Suggested query: Wicherkiewicz and Gambin 2024 study ADHD masking results findings participants methods
+Suggested source: Wicherkiewicz_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+New query: Wicherkiewicz and Gambin 2024 study ADHD masking results findings participants methods
+Target source: Wicherkiewicz_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wicherkiewicz and Gambin 2024 study ADHD masking results findings participants methods
+Source filter: Wicherkiewicz_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 10
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence does not provide the actual findings needed to compare both studies. Wicherkiewicz et al. is described as examining social camouflaging, depression, and life satisfaction, but its results are truncated. For Wurth et al., only the study’s objectives are available; its findings on masking and related outcomes are missing.
+Suggested query: Wurth et al. 2025 ADHD masking study actual results findings associations diagnosis acceptance quality of life
+Suggested source: Wurth_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Wicherkiewicz and Gambin 2024 study ADHD masking results findings participants methods
+New query: Wurth et al. 2025 ADHD masking study actual results findings associations diagnosis acceptance quality of life
+Target source: Wurth_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wurth et al. 2025 ADHD masking study actual results findings associations diagnosis acceptance quality of life
+Source filter: Wurth_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 4
+Total unique chunks: 14
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The comparison is incomplete. Wicherkiewicz et al.’s abstract is truncated before its actual results, so the evidence does not establish the direction or magnitude of associations between camouflaging, depression, and life satisfaction, or the study’s other findings. Wurth et al.’s evidence includes some masking and quality-of-life results but not enough detail for a balanced comparison of the studies’ findings.
+Suggested query: Wicherkiewicz_et_al.pdf results social camouflaging depression life satisfaction correlations regression findings
+Suggested source: Wicherkiewicz_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Wurth et al. 2025 ADHD masking study actual results findings associations diagnosis acceptance quality of life
+New query: Wicherkiewicz_et_al.pdf results social camouflaging depression life satisfaction correlations regression findings
+Target source: Wicherkiewicz_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wicherkiewicz_et_al.pdf results social camouflaging depression life satisfaction correlations regression findings
+Source filter: Wicherkiewicz_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 3
+Total unique chunks: 17
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: True
+Missing information: 
+Suggested query: 
+Suggested source: None
+[AGENT] Sufficient evidence found.
+
+[AGENT] Generating final research answer...
+c
+[AGENT] Verifying research claims...
+Claim support rate: 0.9167
+Unsupported claims: 0
+Contradicted claims: 0
+Invalid citations: []
+
+============================================================
+AGENTIC RESEARCH ANSWER
+============================================================
+Both studies found that ADHD masking/camouflaging was associated with poorer well-being, but they examined different populations and outcomes.
+
+- **Wicherkiewicz et al.** studied 329 Polish women with ADHD. Greater social camouflaging was associated with **lower life satisfaction and more depressive symptoms**, even after controlling for demographic variables. This is a women-specific finding, though the study relied on self-report and was cross-sectional. [10][16]
+- **Wurth et al.** studied adults aged 18–35 in ADHD, autism, and combined ADHD/autism groups; 79% of the total sample were female. Across the study, masking was **negatively associated with quality of life**. The ADHD group had higher quality of life than the autism group, but that group comparison does not establish that masking had a different effect for ADHD specifically. [11][14]
+
+**In short:** Wicherkiewicz et al. provide a finding specifically about women with ADHD and link camouflaging to depression and life satisfaction. Wurth et al. report a broader association between masking and quality of life in a mixed diagnostic sample. The evidence provided does not show whether Wurth et al. found an ADHD-specific masking–quality-of-life association, or whether that association differed by sex. [11][14]
+
+============================================================
+SEARCH HISTORY
+============================================================
+
+Search 1
+Query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+Source: All papers
+Retrieved: 5
+New unique chunks: 5
+
+Search 2
+Query: Wicherkiewicz and Gambin 2024 study ADHD masking results findings participants methods
+Source: Wicherkiewicz_et_al.pdf
+Retrieved: 5
+New unique chunks: 5
+
+Search 3
+Query: Wurth et al. 2025 ADHD masking study actual results findings associations diagnosis acceptance quality of life
+Source: Wurth_et_al.pdf
+Retrieved: 5
+New unique chunks: 4
+
+Search 4
+Query: Wicherkiewicz_et_al.pdf results social camouflaging depression life satisfaction correlations regression findings
+Source: Wicherkiewicz_et_al.pdf
+Retrieved: 5
+New unique chunks: 3
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Narrative Review.pdf | PDF Page 9 | Distance: 0.6814
+[2] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.7023
+[3] Narrative Review.pdf | PDF Page 10 | Distance: 0.7135
+[4] Narrative Review.pdf | PDF Page 12 | Distance: 0.7401
+[5] Miller et al.pdf | PDF Page 7 | Distance: 0.7586
+[6] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.7721
+[7] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.7854
+[8] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.7915
+[9] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.8002
+[10] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.8203
+[11] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.5316
+[12] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.6236
+[13] Wurth_et_al.pdf | PDF Page 4 | Distance: 0.6574
+[14] Wurth_et_al.pdf | PDF Page 8 | Distance: 0.6576
+[15] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.6020
+[16] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.6775
+[17] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.7607
+
+============================================================
+FINAL EVIDENCE ASSESSMENT
+============================================================
+Sufficient: True
+Missing information: None reported
+
+============================================================
+RESEARCH CLAIM VERIFICATION
+============================================================
+
+Claim: Both studies found that ADHD masking or camouflaging was associated with poorer well-being.
+Status: partially_supported
+Explanation: Wicherkiewicz et al. report associations between social camouflaging and lower life satisfaction and more depressive symptoms among women with ADHD. Wurth et al. report an overall negative association between masking and quality of life in a sample combining ADHD, autism, and ADHD/autism participants. The cited evidence does not establish that Wurth et al. found this association specifically within the ADHD group.
+
+Claim: The studies examined different populations and outcomes.
+Status: supported
+Explanation: Wicherkiewicz et al. studied Polish women with ADHD and assessed life satisfaction and depressive symptoms. Wurth et al. studied adults in ADHD, autism, and combined-diagnosis groups and examined quality of life.
+
+Claim: Wicherkiewicz et al. studied 329 Polish women with ADHD.
+Status: supported
+Explanation: The study abstract identifies 329 women with ADHD who took part in an online survey, and the study describes the participants as Polish women.
+
+Claim: In Wicherkiewicz et al., greater social camouflaging was associated with lower life satisfaction and more depressive symptoms.
+Status: supported
+Explanation: The abstract reports a significant negative association with life satisfaction and a positive correlation with depressive symptoms.
+
+Claim: The Wicherkiewicz et al. associations were reported even after controlling for demographic variables.
+Status: supported
+Explanation: The study abstract states that the negative association with life satisfaction and positive correlation with depressive symptoms remained after controlling for demographic variables.
+
+Claim: The Wicherkiewicz et al. finding is specific to women with ADHD.
+Status: supported
+Explanation: The study investigated Polish women with ADHD, so its reported finding is based on that women-specific sample.
+
+Claim: The Wicherkiewicz et al. study relied on self-report and was cross-sectional.
+Status: supported
+Explanation: The study identifies reliance on self-report measures and its cross-sectional design as limitations.
+
+Claim: Wurth et al. studied adults aged 18–35 in ADHD, autism, and combined ADHD/autism groups, and 79% of the sample were female.
+Status: supported
+Explanation: The abstract reports the three diagnostic groups, participant ages of 18–35, and a sample that was 79% female.
+
+Claim: Across the Wurth et al. study, masking was negatively associated with quality of life.
+Status: supported
+Explanation: The study reports that quality of life was negatively associated with masking behaviors. The cited passage presents this as an overall result, not an ADHD-only association.
+
+Claim: The ADHD group in Wurth et al. had higher quality of life than the autism group.
+Status: supported
+Explanation: The cited study passage explicitly reports that the ADHD group scored significantly higher in quality of life than the ASD group.
+
+Claim: The ADHD-versus-autism quality-of-life group comparison does not establish that masking had a different effect for ADHD specifically.
+Status: supported
+Explanation: The cited group comparison concerns quality-of-life scores by diagnostic group; it does not report a group-specific masking association or a test that the masking association differed between groups.
+
+Claim: The cited evidence does not show whether Wurth et al. found an ADHD-specific masking–quality-of-life association or whether that association differed by sex.
+Status: supported
+Explanation: The cited passages report sample composition and overall associations, but do not provide an ADHD-specific masking–quality-of-life result or a sex-specific analysis of that association. This is an appropriately limited statement about what the provided evidence shows.
+
+Overall assessment:
+The answer is mostly reliable and appropriately distinguishes the women-only ADHD study from Wurth et al.'s mixed-diagnostic sample. Its main qualification is important: Wurth et al.'s overall masking–quality-of-life association should not be represented as an ADHD-specific finding.
+
+Citation validation:
+{'total_citations': 4, 'valid_citations': [10, 11, 14, 16], 'invalid_citations': [], 'all_citations_valid': True}
+
+Verification metrics:
+total_claims: 12
+supported_claims: 11
+partially_supported_claims: 1
+unsupported_claims: 0
+contradicted_claims: 0
+claim_support_rate: 0.9167
+verification_time: 12.102
+verification_calls: 1
+input_tokens: 4135
+output_tokens: 1872
+total_tokens: 6007
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+verification_tokens: 6007
+pipeline_tokens: 18834
+total_llm_calls: 6
+retrieval_calls: 4
+generation_calls: 5
+retries: 3
+chunks_retrieved: 20
+unique_chunks: 17
+total_time: 30.663
+input_tokens: 21493
+output_tokens: 3348
+total_tokens: 24841
+verification_calls: 1
+verification_time: 12.102
+claim_support_rate: 0.9167
+
+Enter a research question (or 'exit'): Why are females with ADHD frequently underdiagnosed?
+
+[AGENT] Retrieving evidence...
+Query: cWhy are females with ADHD frequently underdiagnosed?
+Source filter: All papers
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 5
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: True
+Missing information: 
+Suggested query: 
+Suggested source: None
+[AGENT] Sufficient evidence found.
+
+[AGENT] Generating final research answer...
+
+[AGENT] Verifying research claims...
+Claim support rate: 0.7
+Unsupported claims: 0
+Contradicted claims: 0
+Invalid citations: []
+
+============================================================
+AGENTIC RESEARCH ANSWER
+============================================================
+The evidence suggests several reasons girls and women with ADHD may be underdiagnosed:
+
+- **Symptoms may be less readily noticed.** Girls and women with ADHD show, on average, more inattention and internalizing problems, while boys and men show more hyperactive–impulsive symptoms and externalizing problems. This difference may make ADHD less conspicuous to adults around girls, although symptom patterns vary by sample [1].
+- **Referral and assessment may be biased.** Parents and teachers identify more ADHD symptoms in boys and tend to judge their difficulties as greater—even though girls in one cited study reported greater difficulties themselves. The review also reports that girls and women may need more numerous or severe symptoms than boys and men before clinicians consider assessment [5].
+- **Masking and changing demands may delay recognition.** The review describes girls masking symptoms, with symptoms becoming harder to mask as demands for independence increase. If difficulties become more apparent only in adolescence or adulthood, ADHD may be overlooked because diagnostic criteria require symptoms to have been present before age 12 [4].
+- **Later diagnosis can be complicated.** By adulthood, co-occurring problems may make an accurate ADHD diagnosis more difficult [3].
+
+These are possible contributing factors, not a complete or definitive explanation. The evidence also notes that ADHD diagnosis rates among young women have risen, so the extent and pattern of underdiagnosis may vary over time and across populations [4].
+
+============================================================
+SEARCH HISTORY
+============================================================
+
+Search 1
+Query: cWhy are females with ADHD frequently underdiagnosed?
+Source: All papers
+Retrieved: 5
+New unique chunks: 5
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Hinshaw et al.pdf | PDF Page 1 | Distance: 0.5142
+[2] Narrative Review.pdf | PDF Page 11 | Distance: 0.5180
+[3] Chronis-Tuscano et al.pdf | PDF Page 1 | Distance: 0.5384
+[4] Narrative Review.pdf | PDF Page 10 | Distance: 0.5679
+[5] Narrative Review.pdf | PDF Page 8 | Distance: 0.5693
+
+============================================================
+FINAL EVIDENCE ASSESSMENT
+============================================================
+Sufficient: True
+Missing information: None reported
+
+============================================================
+RESEARCH CLAIM VERIFICATION
+============================================================
+
+Claim: Girls and women with ADHD show, on average, more inattention and internalizing problems, while boys and men show more hyperactive–impulsive symptoms and externalizing problems.
+Status: supported
+Explanation: Evidence [1] states this pattern directly, while also noting that observed sex differences depend heavily on whether samples are clinical or nonreferred.
+
+Claim: These symptom differences may make ADHD less conspicuous to adults around girls and women.
+Status: partially_supported
+Explanation: Evidence [1] supports the difference in symptom profiles, but does not directly establish that adults are consequently less likely to notice ADHD.
+
+Claim: Parents and teachers identify more ADHD symptoms in boys and judge their difficulties as greater, although girls in one cited study reported greater difficulties themselves.
+Status: supported
+Explanation: Evidence [5] reports these comparisons, including girls' greater self-reported difficulties in the cited study.
+
+Claim: Girls and women may need more numerous or severe symptoms than boys and men before clinicians consider an ADHD assessment.
+Status: supported
+Explanation: Evidence [5] states that girls and women must have a higher number of and more severe ADHD symptoms before clinicians consider assessment.
+
+Claim: The review describes girls masking symptoms, with symptoms becoming harder to mask as demands for independence increase.
+Status: supported
+Explanation: Evidence [4] says that increasing demands for independence make symptoms more difficult to mask.
+
+Claim: If difficulties become apparent only in adolescence or adulthood, ADHD may be overlooked because diagnostic criteria require symptoms to have been present before age 12.
+Status: supported
+Explanation: Evidence [4] says symptoms may appear to debut in adulthood, making ADHD seem less plausible because a diagnostic criterion requires symptoms before age 12.
+
+Claim: By adulthood, co-occurring problems may make an accurate ADHD diagnosis more difficult.
+Status: supported
+Explanation: Evidence [3] directly states that a cascade of comorbidities by adulthood can further complicate accurate ADHD diagnosis.
+
+Claim: These factors are possible contributors rather than a complete or definitive explanation.
+Status: supported
+Explanation: The evidence describes potential contributing factors and limitations; it does not establish a complete or definitive explanation for underdiagnosis.
+
+Claim: ADHD diagnosis rates among young women have risen.
+Status: partially_supported
+Explanation: Evidence [4] reports that registered diagnoses doubled among young women aged 16–19 in Norway from 1.5% in 2019 to 3.1% in 2022. It supports an increase in that specific population and period, not a general trend across all young women.
+
+Claim: The extent and pattern of underdiagnosis may vary over time and across populations.
+Status: partially_supported
+Explanation: Evidence [1] says symptom differences depend on clinical versus nonreferred samples, and [4] reports a change in Norwegian young women's registered diagnosis rates over time. These findings suggest variation, but do not directly establish how underdiagnosis varies across populations.
+
+Overall assessment:
+The answer is largely consistent with the cited evidence and generally frames the explanations as possible contributors. The main limitation is that the claim about symptoms being less conspicuous to adults is an inference rather than a finding directly established by the cited passage. The reported rise in diagnosis rates is supported only for young women in a specific Norwegian age group and period.
+
+Citation validation:
+{'total_citations': 4, 'valid_citations': [1, 3, 4, 5], 'invalid_citations': [], 'all_citations_valid': True}
+
+Verification metrics:
+total_claims: 10
+supported_claims: 7
+partially_supported_claims: 3
+unsupported_claims: 0
+contradicted_claims: 0
+claim_support_rate: 0.7
+verification_time: 12.001
+verification_calls: 1
+input_tokens: 1863
+output_tokens: 1887
+total_tokens: 3750
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+verification_tokens: 3750
+pipeline_tokens: 4307
+total_llm_calls: 3
+retrieval_calls: 1
+generation_calls: 2
+retries: 0
+chunks_retrieved: 5
+unique_chunks: 5
+total_time: 20.605
+input_tokens: 5280
+output_tokens: 2777
+total_tokens: 8057
+verification_calls: 1
+verification_time: 12.001
+claim_support_rate: 0.7
+
+Enter a research question (or 'exit'): What is the relationship between stigma and masking among women with ADHD?
+
+[AGENT] Retrieving evidence...
+Query: What is the relationship between stigma and masking among women with ADHD?
+Source filter: All papers
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 5
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence gives a theoretical explanation that stigma and social expectations may motivate masking, and a general statement that masking may have psychological costs. It does not report the study’s actual findings on the relationship between stigma and masking among women with ADHD, such as measured associations or relevant results.
+Suggested query: Wicherkiewicz et al. results: measured stigma or self-stigma association with social camouflaging/masking among women with ADHD; report statistical findings
+Suggested source: Wicherkiewicz_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: What is the relationship between stigma and masking among women with ADHD?
+New query: Wicherkiewicz et al. results: measured stigma or self-stigma association with social camouflaging/masking among women with ADHD; report statistical findings
+Target source: Wicherkiewicz_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wicherkiewicz et al. results: measured stigma or self-stigma association with social camouflaging/masking among women with ADHD; report statistical findings
+Source filter: Wicherkiewicz_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 4
+Total unique chunks: 9
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence does not establish a research finding about the relationship between stigma and masking. Wicherkiewicz et al. discuss stigma as a possible reason women camouflage ADHD traits, but the retrieved findings report associations with life satisfaction and depressive symptoms, not a measured association with stigma. The review passages likewise describe stigma-related motives rather than empirical results linking stigma and masking.
+Suggested query: Narrative Review findings or cited empirical studies: is stigma measured and associated with masking/social camouflaging among women with ADHD? Report study results, not background rationale.
+Suggested source: Narrative Review.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Wicherkiewicz et al. results: measured stigma or self-stigma association with social camouflaging/masking among women with ADHD; report statistical findings
+New query: Narrative Review findings or cited empirical studies: is stigma measured and associated with masking/social camouflaging among women with ADHD? Report study results, not background rationale.
+Target source: Narrative Review.pdf
+
+[AGENT] Retrieving evidence...
+Query: Narrative Review findings or cited empirical studies: is stigma measured and associated with masking/social camouflaging among women with ADHD? Report study results, not background rationale.
+Source filter: Narrative Review.pdf
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 14
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence suggests that women may mask ADHD symptoms to meet social expectations and mitigate stigma, but it does not establish a direct empirical relationship between stigma and masking. The retrieved study measured camouflaging, life satisfaction, and depressive symptoms—not stigma—and its reported findings concern those outcomes rather than stigma.
+Suggested query: In Wicherkiewicz and Gambin (2024), inspect the measures and results for any direct assessment of stigma, self-stigma, or perceived stigma and its association with social camouflaging; distinguish measured findings from discussion or background claims.
+Suggested source: Wicherkiewicz_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Narrative Review findings or cited empirical studies: is stigma measured and associated with masking/social camouflaging among women with ADHD? Report study results, not background rationale.
+New query: In Wicherkiewicz and Gambin (2024), inspect the measures and results for any direct assessment of stigma, self-stigma, or perceived stigma and its association with social camouflaging; distinguish measured findings from discussion or background claims.
+Target source: Wicherkiewicz_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: In Wicherkiewicz and Gambin (2024), inspect the measures and results for any direct assessment of stigma, self-stigma, or perceived stigma and its association with social camouflaging; distinguish measured findings from discussion or background claims.
+Source filter: Wicherkiewicz_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 3
+Total unique chunks: 17
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence suggests that women may mask ADHD symptoms to meet social expectations and avoid stigma or exclusion, but these are conceptual explanations rather than findings from a study measuring stigma and masking together. Wicherkiewicz et al. measured camouflaging and well-being, not stigma, so the evidence does not establish a direct empirical relationship or its strength.
+Suggested query: Across the available papers, identify empirical studies of women with ADHD that measured stigma (including perceived or self-stigma) and masking/social camouflaging together; report any association or relevant findings, distinguishing measured results from background claims.
+Suggested source: None
+[AGENT] Maximum retries reached.
+
+[AGENT] Generating final research answer...
+
+[AGENT] Verifying research claims...
+Claim support rate: 1.0
+Unsupported claims: 0
+Contradicted claims: 0
+Invalid citations: []
+
+============================================================
+AGENTIC RESEARCH ANSWER
+============================================================
+The evidence suggests that **stigma can motivate women with ADHD to mask**. Masking is described as a way to meet social expectations, avoid negative attention, and fit in; women may also camouflage ADHD traits to reduce stigma and avoid social exclusion. [1][3] The study discussion links awareness of public stigma with self-stigma—internalizing negative stereotypes—which can harm self-esteem and well-being. [6]
+
+Masking may carry psychological costs. A study of 329 Polish women with ADHD found that greater social camouflaging was associated with lower life satisfaction and more depressive symptoms. [7][9] The authors also discuss stress, rejection concerns, and feeling inauthentic as possible costs of camouflage. [6][16]
+
+**Important limitation:** the supplied evidence does not establish that stigma directly causes masking, or measure the strength of a stigma–masking relationship. The Polish study measured camouflaging and well-being, not stigma itself, and was cross-sectional, so it cannot establish causation. [7][9] Overall, the evidence supports the idea that stigma and social expectations may encourage masking, while masking is associated with poorer well-being—but the direct relationship needs further study.
+
+============================================================
+SEARCH HISTORY
+============================================================
+
+Search 1
+Query: What is the relationship between stigma and masking among women with ADHD?
+Source: All papers
+Retrieved: 5
+New unique chunks: 5
+
+Search 2
+Query: Wicherkiewicz et al. results: measured stigma or self-stigma association with social camouflaging/masking among women with ADHD; report statistical findings
+Source: Wicherkiewicz_et_al.pdf
+Retrieved: 5
+New unique chunks: 4
+
+Search 3
+Query: Narrative Review findings or cited empirical studies: is stigma measured and associated with masking/social camouflaging among women with ADHD? Report study results, not background rationale.
+Source: Narrative Review.pdf
+Retrieved: 5
+New unique chunks: 5
+
+Search 4
+Query: In Wicherkiewicz and Gambin (2024), inspect the measures and results for any direct assessment of stigma, self-stigma, or perceived stigma and its association with social camouflaging; distinguish measured findings from discussion or background claims.
+Source: Wicherkiewicz_et_al.pdf
+Retrieved: 5
+New unique chunks: 3
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Narrative Review.pdf | PDF Page 9 | Distance: 0.5436
+[2] Wicherkiewicz_et_al.pdf | PDF Page 8 | Distance: 0.5508
+[3] Wicherkiewicz_et_al.pdf | PDF Page 6 | Distance: 0.6630
+[4] Wurth_et_al.pdf | PDF Page 2 | Distance: 0.6749
+[5] Narrative Review.pdf | PDF Page 12 | Distance: 0.6773
+[6] Wicherkiewicz_et_al.pdf | PDF Page 6 | Distance: 0.5559
+[7] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.5572
+[8] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.5583
+[9] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.5673
+[10] Narrative Review.pdf | PDF Page 2 | Distance: 0.7469
+[11] Narrative Review.pdf | PDF Page 22 | Distance: 0.7684
+[12] Narrative Review.pdf | PDF Page 13 | Distance: 0.7717
+[13] Narrative Review.pdf | PDF Page 10 | Distance: 0.7977
+[14] Narrative Review.pdf | PDF Page 13 | Distance: 0.8080
+[15] Wicherkiewicz_et_al.pdf | PDF Page 9 | Distance: 0.9000
+[16] Wicherkiewicz_et_al.pdf | PDF Page 6 | Distance: 0.9470
+[17] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.9630
+
+============================================================
+FINAL EVIDENCE ASSESSMENT
+============================================================
+Sufficient: False
+Missing information: The evidence suggests that women may mask ADHD symptoms to meet social expectations and avoid stigma or exclusion, but these are conceptual explanations rather than findings from a study measuring stigma and masking together. Wicherkiewicz et al. measured camouflaging and well-being, not stigma, so the evidence does not establish a direct empirical relationship or its strength.
+
+============================================================
+RESEARCH CLAIM VERIFICATION
+============================================================
+
+Claim: Stigma can motivate women with ADHD to mask.
+Status: supported
+Explanation: The review describes masking as a way to meet social expectations and avoid negative attention, and the study discussion says women with ADHD may use social camouflaging to mitigate stigma and avoid social exclusion. The claim is appropriately phrased as a possibility.
+
+Claim: Masking is described as a way to meet social expectations, avoid negative attention, and fit in; women may camouflage ADHD traits to reduce stigma and avoid social exclusion.
+Status: supported
+Explanation: Evidence [1] describes these purposes of masking, and evidence [3] explicitly connects camouflaging among women with ADHD to mitigating stigma and avoiding social exclusion.
+
+Claim: Awareness of public stigma can lead to self-stigma, in which negative stereotypes are internalized and harm self-esteem and well-being.
+Status: supported
+Explanation: The study discussion makes this connection and describes the negative impact of internalized stereotypes on self-esteem and well-being.
+
+Claim: A study of 329 Polish women with ADHD found that greater social camouflaging was associated with lower life satisfaction and more depressive symptoms.
+Status: supported
+Explanation: The abstract reports 329 women with ADHD and a negative association between camouflaging and life satisfaction, as well as a positive correlation with depressive symptoms. The answer correctly describes associations rather than causal effects.
+
+Claim: The authors discuss stress, rejection concerns, and feeling inauthentic as possible costs of camouflage.
+Status: supported
+Explanation: The discussion describes psychological stress, especially where disclosure could increase social rejection, and says camouflaging may contribute to feelings of inauthenticity and identity conflict.
+
+Claim: The supplied evidence does not establish that stigma directly causes masking or measure the strength of a stigma–masking relationship; the Polish study measured camouflaging and well-being, not stigma, and its cross-sectional design cannot establish causation.
+Status: supported
+Explanation: The abstract identifies the study's focus and measures as camouflaging, life satisfaction, and depressive symptoms, and notes its cross-sectional design. It does not report a measure of stigma or establish a causal relationship.
+
+Claim: The evidence supports the idea that stigma and social expectations may encourage masking, while masking is associated with poorer well-being, but the direct relationship needs further study.
+Status: supported
+Explanation: Evidence [1] and [3] support the qualified link between social expectations or stigma and masking. Evidence [7] and [9] report associations between camouflaging and poorer well-being, while the cited study does not test stigma as a factor, supporting the stated limitation.
+
+Overall assessment:
+The answer accurately distinguishes the proposed stigma-to-masking link from the Polish study's measured associations between camouflaging and well-being. It reports the sample size and cross-sectional limitation correctly and avoids claiming that stigma causes masking.
+
+Citation validation:
+{'total_citations': 6, 'valid_citations': [1, 3, 6, 7, 9, 16], 'invalid_citations': [], 'all_citations_valid': True}
+
+Verification metrics:
+total_claims: 7
+supported_claims: 7
+partially_supported_claims: 0
+unsupported_claims: 0
+contradicted_claims: 0
+claim_support_rate: 1.0
+verification_time: 9.115
+verification_calls: 1
+input_tokens: 4415
+output_tokens: 1352
+total_tokens: 5767
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+verification_tokens: 5767
+pipeline_tokens: 20042
+total_llm_calls: 6
+retrieval_calls: 4
+generation_calls: 5
+retries: 3
+chunks_retrieved: 20
+unique_chunks: 17
+total_time: 34.489
+input_tokens: 22252
+output_tokens: 3557
+total_tokens: 25809
+verification_calls: 1
+verification_time: 9.115
+claim_support_rate: 1.0
