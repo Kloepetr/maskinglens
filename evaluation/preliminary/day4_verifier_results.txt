@@ -1,0 +1,509 @@
+
+Claim: The provided results do not report a percentage of participants who masked.
+Status: supported
+Explanation: The supplied abstract excerpt describes an association between social camouflaging and life satisfaction but gives no percentage of participants who masked.
+
+Claim: The study's findings cannot be used to estimate a worldwide rate.
+Status: supported
+Explanation: The evidence describes a Polish sample and provides no worldwide prevalence estimate, so it does not establish a global rate.
+
+Overall assessment:
+The answer is appropriately cautious: the cited evidence describes a Polish sample and does not provide a percentage or worldwide estimate.
+
+Citation validation:
+{'total_citations': 1, 'valid_citations': [6], 'invalid_citations': [], 'all_citations_valid': True}
+
+Verification metrics:
+total_claims: 4
+supported_claims: 4
+partially_supported_claims: 0
+unsupported_claims: 0
+contradicted_claims: 0
+claim_support_rate: 1.0
+verification_time: 5.535
+verification_calls: 1
+input_tokens: 1923
+output_tokens: 700
+total_tokens: 2623
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+retrieval_calls: 2
+generation_calls: 3
+retries: 1
+chunks_retrieved: 10
+unique_chunks: 7
+total_time: 16.069
+input_tokens: 7281
+output_tokens: 1546
+total_tokens: 8827
+verification_calls: 1
+verification_time: 5.535
+claim_support_rate: 1.0
+
+Enter a research question (or 'exit'): Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+
+[AGENT] Retrieving evidence...
+Query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+Source filter: All papers
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 5
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence does not include Wicherkiewicz et al.’s actual findings, and Wurth et al.’s results on masking are only described broadly. The studies’ findings cannot yet be meaningfully compared.
+Suggested query: Wicherkiewicz et al. ADHD social camouflaging masking study results findings sample measures
+Suggested source: Wicherkiewicz_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+New query: Wicherkiewicz et al. ADHD social camouflaging masking study results findings sample measures
+Target source: Wicherkiewicz_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wicherkiewicz et al. ADHD social camouflaging masking study results findings sample measures
+Source filter: Wicherkiewicz_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 10
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The evidence does not provide the complete findings needed to compare the studies. Wicherkiewicz et al.'s abstract is truncated before the results are fully reported, and Wurth et al. is represented only by a general statement about masking being common, without the specific masking findings needed for comparison.
+Suggested query: Wicherkiewicz ADHD social camouflaging results depression life satisfaction coefficients regression; report full study findings
+Suggested source: Wicherkiewicz_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Wicherkiewicz et al. ADHD social camouflaging masking study results findings sample measures
+New query: Wicherkiewicz ADHD social camouflaging results depression life satisfaction coefficients regression; report full study findings
+Target source: Wicherkiewicz_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wicherkiewicz ADHD social camouflaging results depression life satisfaction coefficients regression; report full study findings
+Source filter: Wicherkiewicz_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 3
+Total unique chunks: 13
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: Wicherkiewicz et al.'s findings are represented: in Polish women with ADHD, social camouflaging was associated with lower life satisfaction and more depressive symptoms, including after adjustment. Wurth et al.'s actual findings about ADHD masking are not sufficiently represented; the available passages give the study sample and only partial context, not the relevant results needed for comparison.
+Suggested query: Wurth et al. 2025 results ADHD masking findings prevalence associations quality of life diagnosis acceptance ADHD-only group
+Suggested source: Wurth_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Wicherkiewicz ADHD social camouflaging results depression life satisfaction coefficients regression; report full study findings
+New query: Wurth et al. 2025 results ADHD masking findings prevalence associations quality of life diagnosis acceptance ADHD-only group
+Target source: Wurth_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wurth et al. 2025 results ADHD masking findings prevalence associations quality of life diagnosis acceptance ADHD-only group
+Source filter: Wurth_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 3
+Total unique chunks: 16
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: Wicherkiewicz et al.’s broad finding is represented: among Polish women with ADHD, greater social camouflaging was associated with lower life satisfaction and more depressive symptoms, including after adjustment. Wurth et al.’s actual masking findings are not adequately represented: the excerpts do not show the study’s masking results or how masking related to diagnosis acceptance and quality of life, so a findings-based comparison cannot yet be made.
+Suggested query: Wurth et al. 2025 ADHD-only group masking results actual findings associations diagnosis agreement liking quality of life
+Suggested source: Wurth_et_al.pdf
+[AGENT] Maximum retries reached.
+
+[AGENT] Generating final research answer...
+
+[AGENT] Verifying research claims...
+Claim support rate: 1.0
+Unsupported claims: 0
+Contradicted claims: 0
+Invalid citations: []
+
+============================================================
+AGENTIC RESEARCH ANSWER
+============================================================
+**Wicherkiewicz et al.** studied 329 Polish women with ADHD and found that greater social camouflaging was associated with lower life satisfaction and more depressive symptoms, including after adjustment for demographic variables. The study was cross-sectional and relied on self-reported ADHD diagnoses, so it does not establish that camouflaging caused these outcomes. [6][12]
+
+**Wurth et al.** surveyed adults aged 18–35 in separate ADHD, ASD, and combined-diagnosis groups; 79% of the overall sample were female. The authors report that their findings support masking being relatively common among people with ADHD, but the evidence provided here does not give an ADHD-specific estimate or detailed results linking ADHD masking to quality of life. [2][5]
+
+**Comparison:** Wicherkiewicz et al. provide a women-specific finding about how camouflaging relates to well-being. Wurth et al. offer broader evidence that adults with ADHD engage in masking, from a sample that included—but was not limited to—women. The excerpts do not support a direct comparison of masking levels or of its effects across the two studies; they also do not provide enough detail to compare the studies’ masking measures. [2][6][9]
+
+============================================================
+SEARCH HISTORY
+============================================================
+
+Search 1
+Query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+Source: All papers
+Retrieved: 5
+New unique chunks: 5
+
+Search 2
+Query: Wicherkiewicz et al. ADHD social camouflaging masking study results findings sample measures
+Source: Wicherkiewicz_et_al.pdf
+Retrieved: 5
+New unique chunks: 5
+
+Search 3
+Query: Wicherkiewicz ADHD social camouflaging results depression life satisfaction coefficients regression; report full study findings
+Source: Wicherkiewicz_et_al.pdf
+Retrieved: 5
+New unique chunks: 3
+
+Search 4
+Query: Wurth et al. 2025 results ADHD masking findings prevalence associations quality of life diagnosis acceptance ADHD-only group
+Source: Wurth_et_al.pdf
+Retrieved: 5
+New unique chunks: 3
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.7026
+[2] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.7683
+[3] Wurth_et_al.pdf | PDF Page 2 | Distance: 0.7724
+[4] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.7790
+[5] Wurth_et_al.pdf | PDF Page 7 | Distance: 0.7797
+[6] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.5877
+[7] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.5943
+[8] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.6143
+[9] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.6257
+[10] Wicherkiewicz_et_al.pdf | PDF Page 8 | Distance: 0.6420
+[11] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.5252
+[12] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.6308
+[13] Wicherkiewicz_et_al.pdf | PDF Page 6 | Distance: 0.6415
+[14] Wurth_et_al.pdf | PDF Page 10 | Distance: 0.6469
+[15] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.6485
+[16] Wurth_et_al.pdf | PDF Page 8 | Distance: 0.6508
+
+============================================================
+FINAL EVIDENCE ASSESSMENT
+============================================================
+Sufficient: False
+Missing information: Wicherkiewicz et al.’s broad finding is represented: among Polish women with ADHD, greater social camouflaging was associated with lower life satisfaction and more depressive symptoms, including after adjustment. Wurth et al.’s actual masking findings are not adequately represented: the excerpts do not show the study’s masking results or how masking related to diagnosis acceptance and quality of life, so a findings-based comparison cannot yet be made.
+
+============================================================
+RESEARCH CLAIM VERIFICATION
+============================================================
+
+Claim: Wicherkiewicz et al. studied 329 Polish women with ADHD.
+Status: supported
+Explanation: The abstract identifies 329 Polish women with ADHD as participants.
+
+Claim: In Wicherkiewicz et al., greater social camouflaging was associated with lower life satisfaction and more depressive symptoms, including after adjustment for demographic variables.
+Status: supported
+Explanation: The abstract reports a significant negative association with life satisfaction and a positive correlation with depressive symptoms, even after controlling for demographic variables.
+
+Claim: Wicherkiewicz et al. used a cross-sectional design and self-reported ADHD diagnoses, so the study does not establish that camouflaging caused the outcomes.
+Status: supported
+Explanation: The abstract identifies the cross-sectional design and self-reported ADHD diagnosis as limitations. The reported associations therefore do not establish causation.
+
+Claim: Wurth et al. surveyed adults aged 18–35 in separate ADHD, ASD, and combined ADHD-and-ASD groups; 79% of the overall sample were female.
+Status: supported
+Explanation: The methods summary gives the three diagnostic groups, the age range, and the overall sample's female proportion.
+
+Claim: Wurth et al. report findings supporting masking as relatively common among people with ADHD, but the evidence provided here gives neither an ADHD-specific estimate nor detailed results linking ADHD masking to quality of life.
+Status: supported
+Explanation: The authors describe their findings as supporting masking being relatively common among individuals with ADHD. The supplied excerpts give the overall group composition and that general conclusion, but no ADHD-specific masking estimate or detailed ADHD-masking-to-quality-of-life results.
+
+Claim: Wicherkiewicz et al. provide a women-specific finding about the relationship between camouflaging and well-being.
+Status: supported
+Explanation: The study concerns Polish women with ADHD and reports associations between camouflaging, life satisfaction, and depressive symptoms.
+
+Claim: Wurth et al. provide broader evidence that adults with ADHD engage in masking, from a sample that included—but was not limited to—women.
+Status: supported
+Explanation: The authors characterize masking as relatively common among individuals with ADHD, and the study sample was 79% female, not exclusively female.
+
+Claim: The excerpts do not support a direct comparison of masking levels or effects across the two studies, and do not provide enough detail to compare their masking measures.
+Status: supported
+Explanation: The excerpts provide no direct cross-study comparison. They describe Wicherkiewicz et al.'s ADHD-specific scale, but do not give enough detail about Wurth et al.'s masking measure or ADHD-specific results to compare levels, effects, or measures.
+
+Overall assessment:
+The answer is well supported by the supplied excerpts. It accurately distinguishes Wicherkiewicz et al.'s women-specific association findings from Wurth et al.'s mixed-diagnosis sample and appropriately avoids causal claims or unsupported direct comparisons.
+
+Citation validation:
+{'total_citations': 5, 'valid_citations': [2, 5, 6, 9, 12], 'invalid_citations': [], 'all_citations_valid': True}
+
+Verification metrics:
+total_claims: 8
+supported_claims: 8
+partially_supported_claims: 0
+unsupported_claims: 0
+contradicted_claims: 0
+claim_support_rate: 1.0
+verification_time: 8.631
+verification_calls: 1
+input_tokens: 3931
+output_tokens: 1325
+total_tokens: 5256
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+retrieval_calls: 4
+generation_calls: 5
+retries: 3
+chunks_retrieved: 20
+unique_chunks: 16
+total_time: 25.305
+input_tokens: 19194
+output_tokens: 3041
+total_tokens: 22235
+verification_calls: 1
+verification_time: 8.631
+claim_support_rate: 1.0
+
+Enter a research question (or 'exit'): exit
+touch evaluation/preliminary/day4_optimization_results.txt%                                                 
+(.venv-mask) kloepetr@Kloes-MacBook-Air-3 maskinglens % touch evaluation/preliminary/day4_optimization_resul
+ts.txt
+(.venv-mask) kloepetr@Kloes-MacBook-Air-3 maskinglens % touch evaluation/preliminary/day4_verifier_results.txt
+(.venv-mask) kloepetr@Kloes-MacBook-Air-3 maskinglens % python3 -m py_compile agent.py
+python3 agent.py
+============================================================
+MaskingLens: Agentic RAG
+============================================================
+Language model: gpt-6-luna
+Retrieval Top-K: 5
+Maximum retries: 3
+
+Enter a research question (or 'exit'): Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+
+[AGENT] Retrieving evidence...
+Query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+Source filter: All papers
+Retrieved chunks: 5
+New unique chunks: 5
+Total unique chunks: 5
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: The retrieved evidence does not provide the actual findings from Wicherkiewicz et al., and the Wurth et al. passage only gives a broad conclusion that masking is relatively common among participants with ADHD. A comparison of the studies’ findings is therefore incomplete.
+Suggested query: Wicherkiewicz et al. ADHD women social camouflaging masking study results findings prevalence associations
+Suggested source: Wicherkiewicz_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+New query: Wicherkiewicz et al. ADHD women social camouflaging masking study results findings prevalence associations
+Target source: Wicherkiewicz_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wicherkiewicz et al. ADHD women social camouflaging masking study results findings prevalence associations
+Source filter: Wicherkiewicz_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 4
+Total unique chunks: 9
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: Wicherkiewicz et al.'s main findings are represented: in Polish women with ADHD, social camouflaging was associated with lower life satisfaction and more depressive symptoms, including after demographic controls. Wurth et al.'s actual masking results are not represented; the available passages describe the study and say masking is relatively common, but provide no specific results or numerical findings to compare.
+Suggested query: Wurth et al. 2025 results findings ADHD masking prevalence scores associations diagnosis acceptance quality of life
+Suggested source: Wurth_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Wicherkiewicz et al. ADHD women social camouflaging masking study results findings prevalence associations
+New query: Wurth et al. 2025 results findings ADHD masking prevalence scores associations diagnosis acceptance quality of life
+Target source: Wurth_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wurth et al. 2025 results findings ADHD masking prevalence scores associations diagnosis acceptance quality of life
+Source filter: Wurth_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 3
+Total unique chunks: 12
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: False
+Missing information: Wicherkiewicz et al.'s findings are represented: among 329 women with ADHD, greater social camouflaging was associated with lower life satisfaction and more depressive symptoms, including after adjustment for demographic variables. Wurth et al.'s actual findings are only partially represented: masking was common and context-dependent, and one passage reports high masking at school/work, but the available evidence does not provide the complete ADHD-specific masking results or the study's findings on how masking related to quality of life. Those details are needed for a balanced comparison.
+Suggested query: Wurth et al. 2025 Results Discussion ADHD group masking prevalence context quality of life association masking findings
+Suggested source: Wurth_et_al.pdf
+[AGENT] Additional evidence needed.
+
+[AGENT] Refining search query...
+Previous query: Wurth et al. 2025 results findings ADHD masking prevalence scores associations diagnosis acceptance quality of life
+New query: Wurth et al. 2025 Results Discussion ADHD group masking prevalence context quality of life association masking findings
+Target source: Wurth_et_al.pdf
+
+[AGENT] Retrieving evidence...
+Query: Wurth et al. 2025 Results Discussion ADHD group masking prevalence context quality of life association masking findings
+Source filter: Wurth_et_al.pdf
+Retrieved chunks: 5
+New unique chunks: 2
+Total unique chunks: 14
+
+[AGENT] Assessing evidence sufficiency...
+Evidence sufficient: True
+Missing information: 
+Suggested query: 
+Suggested source: None
+[AGENT] Sufficient evidence found.
+
+[AGENT] Generating final research answer...
+
+[AGENT] Verifying research claims...
+Claim support rate: 0.9231
+Unsupported claims: 0
+Contradicted claims: 0
+Invalid citations: []
+
+============================================================
+AGENTIC RESEARCH ANSWER
+============================================================
+Both studies found that ADHD masking was associated with poorer well-being, but they studied different populations and outcomes.
+
+- **Wicherkiewicz et al.** focused specifically on 329 Polish women with ADHD. Greater social camouflaging was associated with **lower life satisfaction and more depressive symptoms**, even after controlling for demographic variables. The authors note that the study used self-reports, was cross-sectional, and relied on participants’ self-reported ADHD diagnoses, so it cannot establish that masking caused these outcomes. [6][9]
+- **Wurth et al.** studied a broader sample of young adults aged 18–35: 803 with ADHD, 158 with autism, and 95 with both; 79% of the sample were female. Masking was common and varied by social context. Across the study, masking in school/work, with family, and with neurodivergent peers was each associated with lower quality of life. [2][12][14] The authors also reported evidence that masking is relatively common among people with ADHD, though autism participants scored higher than the ADHD group for masking among peers with the same diagnosis; other masking-context comparisons did not show significant diagnostic-group differences. [5][10][13]
+
+**In short:** the findings point in a similar direction—more masking or camouflaging was linked with worse well-being. However, Wicherkiewicz et al. provide a women-specific ADHD finding about life satisfaction and depressive symptoms, while Wurth et al. report quality-of-life associations in a mixed ADHD/autism sample. The evidence provided does not give a women-only ADHD analysis from Wurth et al., so the studies cannot be directly compared as findings about women with ADHD. [2][6][9]
+
+============================================================
+SEARCH HISTORY
+============================================================
+
+Search 1
+Query: Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking.
+Source: All papers
+Retrieved: 5
+New unique chunks: 5
+
+Search 2
+Query: Wicherkiewicz et al. ADHD women social camouflaging masking study results findings prevalence associations
+Source: Wicherkiewicz_et_al.pdf
+Retrieved: 5
+New unique chunks: 4
+
+Search 3
+Query: Wurth et al. 2025 results findings ADHD masking prevalence scores associations diagnosis acceptance quality of life
+Source: Wurth_et_al.pdf
+Retrieved: 5
+New unique chunks: 3
+
+Search 4
+Query: Wurth et al. 2025 Results Discussion ADHD group masking prevalence context quality of life association masking findings
+Source: Wurth_et_al.pdf
+Retrieved: 5
+New unique chunks: 2
+
+============================================================
+RETRIEVED SOURCES
+============================================================
+[1] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.7023
+[2] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.7679
+[3] Wurth_et_al.pdf | PDF Page 2 | Distance: 0.7722
+[4] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.7788
+[5] Wurth_et_al.pdf | PDF Page 7 | Distance: 0.7795
+[6] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.5195
+[7] Wicherkiewicz_et_al.pdf | PDF Page 2 | Distance: 0.5251
+[8] Wicherkiewicz_et_al.pdf | PDF Page 8 | Distance: 0.5552
+[9] Wicherkiewicz_et_al.pdf | PDF Page 1 | Distance: 0.5628
+[10] Wurth_et_al.pdf | PDF Page 4 | Distance: 0.6038
+[11] Wurth_et_al.pdf | PDF Page 1 | Distance: 0.6308
+[12] Wurth_et_al.pdf | PDF Page 9 | Distance: 0.6549
+[13] Wurth_et_al.pdf | PDF Page 4 | Distance: 0.6334
+[14] Wurth_et_al.pdf | PDF Page 6 | Distance: 0.6553
+
+============================================================
+FINAL EVIDENCE ASSESSMENT
+============================================================
+Sufficient: True
+Missing information: None reported
+
+============================================================
+RESEARCH CLAIM VERIFICATION
+============================================================
+
+Claim: Both studies found that ADHD masking was associated with poorer well-being.
+Status: partially_supported
+Explanation: Wicherkiewicz et al. report associations between camouflaging and poorer well-being specifically among women with ADHD. Wurth et al. report negative associations between masking and quality of life across a mixed ADHD/autism sample, but the cited evidence does not establish that this association is specific to the ADHD participants.
+
+Claim: The studies examined different populations and outcomes.
+Status: supported
+Explanation: Wicherkiewicz et al. studied Polish women with ADHD and measured life satisfaction and depressive symptoms. Wurth et al. studied young adults across ADHD, autism, and co-occurring ADHD/autism groups and examined quality of life.
+
+Claim: Wicherkiewicz et al. focused on 329 Polish women with ADHD.
+Status: supported
+Explanation: The study abstract reports an online survey of 329 women with ADHD in Poland.
+
+Claim: In Wicherkiewicz et al., greater social camouflaging was associated with lower life satisfaction and more depressive symptoms, even after controlling for demographic variables.
+Status: supported
+Explanation: The abstract reports a significant negative association with life satisfaction and a positive correlation with depressive symptoms, including after controlling for demographic variables.
+
+Claim: Wicherkiewicz et al. relied on self-reports, used a cross-sectional design, and included participants with self-reported ADHD diagnoses, so the study cannot establish that masking caused the outcomes.
+Status: supported
+Explanation: The cited evidence identifies those limitations. The reported design and associations do not establish causation.
+
+Claim: Wurth et al. studied adults aged 18–35, including 803 participants with ADHD, 158 with autism, and 95 with both; 79% of the sample were female.
+Status: supported
+Explanation: These ages, diagnostic-group sample sizes, and the female proportion are stated in the study description.
+
+Claim: In Wurth et al., masking was common and varied by social context.
+Status: supported
+Explanation: The study conclusion states that masking behaviors were common and context-dependent.
+
+Claim: In Wurth et al., masking in school/work, with family, and with neurodivergent peers was each associated with lower quality of life.
+Status: supported
+Explanation: Quality of life was negatively correlated with masking in all three contexts. The evidence supports association, not causation.
+
+Claim: Wurth et al. reported that masking is relatively common among people with ADHD.
+Status: supported
+Explanation: The authors explicitly describe their findings as supporting evidence that masking behaviors are relatively common among individuals with ADHD.
+
+Claim: In Wurth et al., autism participants scored higher than the ADHD group for masking among peers with the same diagnosis, while other masking-context comparisons showed no significant diagnostic-group differences.
+Status: supported
+Explanation: The cited results report the higher autism-group score for masking among same-diagnosis peers and no significant diagnostic-group differences for the other masking types.
+
+Claim: Overall, the studies point in a similar direction: more masking or camouflaging was linked with worse well-being.
+Status: supported
+Explanation: Wicherkiewicz et al. report camouflaging associations with lower life satisfaction and more depressive symptoms; Wurth et al. report negative correlations between masking and quality of life across the study sample.
+
+Claim: Wicherkiewicz et al. provide a women-specific ADHD finding about life satisfaction and depressive symptoms, whereas Wurth et al. report quality-of-life associations in a mixed ADHD/autism sample.
+Status: supported
+Explanation: The cited study descriptions and results support this distinction in populations and outcomes.
+
+Claim: The evidence provided does not give a women-only ADHD analysis from Wurth et al., so the studies cannot be directly compared as findings about women with ADHD.
+Status: supported
+Explanation: The cited Wurth evidence describes the overall mixed sample, including its 79% female composition, but does not provide a women-only ADHD analysis. The qualification that the studies cannot be directly compared specifically as findings about women with ADHD is therefore appropriate.
+
+Overall assessment:
+The answer is largely well supported and accurately distinguishes the women-only ADHD study from Wurth et al.'s mixed diagnostic sample. Its main qualification is important: Wurth et al.'s cited masking–quality-of-life associations are reported for the study sample, not established here as ADHD-specific.
+
+Citation validation:
+{'total_citations': 8, 'valid_citations': [2, 5, 6, 9, 10, 12, 13, 14], 'invalid_citations': [], 'all_citations_valid': True}
+
+Verification metrics:
+total_claims: 13
+supported_claims: 12
+partially_supported_claims: 1
+unsupported_claims: 0
+contradicted_claims: 0
+claim_support_rate: 0.9231
+verification_time: 13.316
+verification_calls: 1
+input_tokens: 3799
+output_tokens: 1978
+total_tokens: 5777
+
+============================================================
+PERFORMANCE METRICS
+============================================================
+verification_tokens: 5777
+pipeline_tokens: 16539
+total_llm_calls: 6
+retrieval_calls: 4
+generation_calls: 5
+retries: 3
+chunks_retrieved: 20
+unique_chunks: 14
+total_time: 31.607
+input_tokens: 18772
+output_tokens: 3544
+total_tokens: 22316
+verification_calls: 1
+verification_time: 13.316
+claim_support_rate: 0.9231
