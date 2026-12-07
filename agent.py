@@ -5,7 +5,7 @@ from typing import TypedDict, Optional
 
 from langgraph.graph import StateGraph, START, END
 from openai import OpenAI
-
+from verifier import verify_answer
 from config import (
     OPENAI_API_KEY,
     OPENAI_MODEL,
@@ -52,7 +52,12 @@ class AgentState(TypedDict):
     input_tokens: int
     output_tokens: int
     total_tokens: int
-
+    
+    #verify
+    verification: dict
+    verification_calls: int
+    
+    
 #evidence deduplication
 def merge_passages(existing_passages, new_passages):
 
@@ -346,23 +351,72 @@ def generate_node(state: AgentState):
         )
     }
 
+#checks the generated answer and adds verification token consumption to the overall system metrics.
+def verify_node(state: AgentState):
+
+    print("\n[AGENT] Verifying research claims...")
+
+    result = verify_answer(
+        question=state["question"],
+        answer=state["answer"],
+        passages=state["passages"]
+    )
+
+    metrics = result["metrics"]
+
+    print(
+        "Claim support rate:",
+        metrics["claim_support_rate"]
+    )
+
+    print(
+        "Unsupported claims:",
+        metrics["unsupported_claims"]
+    )
+
+    print(
+        "Contradicted claims:",
+        metrics["contradicted_claims"]
+    )
+
+    print(
+        "Invalid citations:",
+        result["citation_validation"]["invalid_citations"]
+    )
+
+    return {
+        "verification": result,
+        "verification_calls": (
+            state["verification_calls"] + 1
+        ),
+        "input_tokens": (
+            state["input_tokens"]
+            + metrics["input_tokens"]
+        ),
+        "output_tokens": (
+            state["output_tokens"]
+            + metrics["output_tokens"]
+        ),
+        "total_tokens": (
+            state["total_tokens"]
+            + metrics["total_tokens"]
+        )
+    }
 
 #langchain portion, connecting refine answer and answer being generated
+
 def build_agent():
 
     workflow = StateGraph(AgentState)
-
-    # Register workflow nodes
     workflow.add_node("retrieve", retrieve_node)
     workflow.add_node("assess", assess_node)
     workflow.add_node("refine", refine_node)
     workflow.add_node("generate", generate_node)
+    workflow.add_node("verify", verify_node)
 
-    # Initial workflow
     workflow.add_edge(START, "retrieve")
     workflow.add_edge("retrieve", "assess")
 
-    # Conditional decision-making
     workflow.add_conditional_edges(
         "assess",
         route_after_assessment,
@@ -372,16 +426,14 @@ def build_agent():
         }
     )
 
-    # Adaptive retrieval loop
     workflow.add_edge("refine", "retrieve")
 
-    # Finish after generating the answer
-    workflow.add_edge("generate", END)
+    workflow.add_edge("generate", "verify")
+    workflow.add_edge("verify", END)
 
     return workflow.compile()
 
-
-agent = build_agent()
+agent = build_agent()  
 
 
 #agent execution
@@ -395,6 +447,9 @@ def agentic_rag(question):
     start_time = time.perf_counter()
 
     initial_state = {
+        "verification": {},
+        "verification_calls": 0,
+        
         "question": question,
         "current_query": question,
         "source_filter": None,
@@ -435,7 +490,7 @@ def agentic_rag(question):
         "search_history": result["search_history"],
         "sufficient": result["sufficient"],
         "missing_information": result["missing_information"],
-
+        "verification": result["verification"],
         "metrics": {
             "retrieval_calls": result["retrieval_calls"],
             "generation_calls": result["generation_calls"],
@@ -448,7 +503,10 @@ def agentic_rag(question):
             "total_time": round(total_time, 3),
             "input_tokens": result["input_tokens"],
             "output_tokens": result["output_tokens"],
-            "total_tokens": result["total_tokens"]
+            "total_tokens": result["total_tokens"],
+            "verification_calls": result["verification_calls"],
+            "verification_time": result["verification"]["metrics"]["verification_time"],
+            "claim_support_rate": result["verification"]["metrics"]["claim_support_rate"],
         }
     }
 
@@ -499,6 +557,30 @@ def display_agent_result(result):
         f"Missing information: "
         f"{result['missing_information'] or 'None reported'}"
     )
+
+
+    print("\n" + "=" * 60)
+    print("RESEARCH CLAIM VERIFICATION")
+    print("=" * 60)
+
+    verification = result["verification"]
+
+    for claim in verification["claims"]:
+
+        print(f"\nClaim: {claim['claim']}")
+        print(f"Status: {claim['status']}")
+        print(f"Explanation: {claim['explanation']}")
+
+    print("\nOverall assessment:")
+    print(verification["overall_assessment"])
+
+    print("\nCitation validation:")
+    print(verification["citation_validation"])
+
+    print("\nVerification metrics:")
+
+    for key, value in verification["metrics"].items():
+        print(f"{key}: {value}")
 
     print("\n" + "=" * 60)
     print("PERFORMANCE METRICS")
