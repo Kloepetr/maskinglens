@@ -289,3 +289,22 @@ The initial document ingestion pipeline has been successfully implemented and va
 -Adaptive, source-specific query refinement.
 -Expanded research corpus from 3 to 20 documents.
 -Automated comparative evaluation and experimental logging.
+
+## Phase 5: Interactive research app with Streamlit
+
+-Baseline RAG with fixed semantic retrieval.
+-Agentic RAG with adaptive retrieval and evidence assessment.
+-Side-by-side architecture comparison.
+-Research answers with traceable evidence citations.
+-Expandable research passages and source information.
+-Adaptive search history and query refinement transparency.
+-Individual claim verification results.
+-Computational performance metrics and comparison charts.
+-Research corpus and model configuration overview.
+-Session-based result persistence.
+-Custom navy and teal interface.
+
+How to run on local host:
+1. source .venv-mask/bin/activate
+2. python3 -m pip install -r requirements.txt
+3. python3 -m streamlit run app.py
