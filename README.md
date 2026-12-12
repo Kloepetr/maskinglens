@@ -308,3 +308,111 @@ How to run on local host:
 1. source .venv-mask/bin/activate
 2. python3 -m pip install -r requirements.txt
 3. python3 -m streamlit run app.py
+
+
+## Formal Experimental Evaluation
+
+### Experimental Design
+
+MaskingLens was evaluated through a comparative experiment between traditional RAG and agentic RAG to investigate whether adaptive retrieval improves the quality and completeness of academic research responses.
+
+Both architectures were evaluated using the same research corpus, language model, embedding model, and initial retrieval configuration.
+
+| Parameter | Configuration |
+|---|---|
+| Research documents | 20 |
+| Indexed chunks | 2,803 |
+| Evaluation questions | 20 |
+| Question categories | 5 |
+| Total experimental runs | 40 |
+| Language model | gpt-6-luna |
+| Embedding model | text-embedding-3-small |
+| Chunk size | 1,000 characters |
+| Chunk overlap | 200 characters |
+| Top-k retrieval | 5 |
+| Maximum retrieval retries | 3 |
+
+### Experimental Results
+
+| Metric | Baseline RAG | Agentic RAG |
+|---|---:|---:|
+| Human-evaluated answer quality | 76% | 81% |
+| Mean automated claim support | 98.06% | 93.74% |
+| Average unique evidence chunks | 5.0 | 10.5 |
+| Average retrieval calls | 1.0 | 3.1 |
+| Average response time | 7.83 s | 17.51 s |
+| Average LLM tokens | 3,833 | 15,145 |
+| Invalid citation IDs | 0 | 0 |
+| Successful executions | 20/20 | 20/20 |
+
+### Human Evaluation
+
+Generated responses were evaluated using a 10-point rubric consisting of correctness, completeness, population precision, and acknowledgment of evidence limitations.
+
+![Overall answer quality](evaluation/figures/01_answer_quality.png)
+
+Agentic RAG achieved an overall score of 81%, compared with 76% for baseline RAG, representing a five-percentage-point improvement.
+
+![Category performance](evaluation/figures/02_category_quality.png)
+
+The largest improvement occurred in cross-study comparison, where agentic RAG increased answer quality from 72.5% to 92.5%. This suggests that adaptive retrieval may be particularly beneficial for research tasks requiring evidence integration across multiple academic publications.
+
+### Automated Verification versus Human Evaluation
+
+![Grounding versus answer quality](evaluation/figures/03_grounding_vs_quality.png)
+
+Although baseline RAG achieved a higher automated claim support rate, agentic RAG achieved higher human-evaluated answer quality.
+
+This demonstrates an important distinction between evidence grounding and answer completeness. A response can be fully supported by retrieved evidence while failing to answer the original research question.
+
+### Evidence Coverage
+
+![Retrieval coverage](evaluation/figures/04_retrieval_coverage.png)
+
+Agentic RAG retrieved an average of 10.5 unique evidence chunks per question, compared with 5.0 for baseline RAG, representing a 110% increase in retrieved evidence volume.
+
+However, increased retrieval volume does not necessarily establish increased evidence relevance.
+
+### Computational Trade-offs
+
+![Token consumption](evaluation/figures/05a_tokens.png)
+
+![Response latency](evaluation/figures/05b_latency.png)
+
+Agentic RAG consumed approximately 3.95 times as many LLM tokens and required 2.24 times the response time of baseline RAG.
+
+These findings highlight the trade-off between research answer completeness and computational efficiency.
+
+### Limitations
+
+- The evaluation corpus contains only 20 academic publications.
+- Some evaluation questions overlap with questions used during development.
+- Each question was evaluated once per architecture.
+- Automated verification uses the same language model rather than an independent evaluator.
+- Human evaluation was conducted by a single reviewer without blinded architecture labels.
+- Some reference answers remain provisional pending full corpus validation.
+- PDF preprocessing introduced non-substantive chunks, including repetitive article headers.
+- Retrieval volume does not independently measure evidence relevance.
+- Recorded token consumption excludes embedding tokens.
+- Latency measurements have slightly different timing boundaries between architectures.
+- The reported improvements are descriptive and do not establish statistical significance.
+
+### Future Development
+
+Future iterations of MaskingLens will investigate:
+
+- Improved PDF preprocessing and removal of repetitive headers.
+- Hybrid semantic and keyword-based retrieval.
+- Evidence relevance reranking.
+- Dynamic retrieval budgets based on question complexity.
+- Independent claim verification.
+- Larger evaluation datasets and multiple human reviewers.
+- Expansion of the academic research corpus.
+
+### Conclusion
+
+The experimental results suggest that agentic RAG can improve the completeness and overall quality of academic research responses, particularly for cross-study comparisons. However, these improvements introduce substantial computational overhead and do not necessarily improve automated claim support.
+
+MaskingLens demonstrates the potential of adaptive retrieval as a research assistance tool while highlighting the importance of evidence quality, population-specific reasoning, and responsible acknowledgment of research limitations.
+
+The system is intended to support academic researchers rather than replace independent literature review, clinical judgment, or scientific interpretation.
