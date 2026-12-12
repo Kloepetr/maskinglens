@@ -31,32 +31,119 @@ RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
 # 2. Preliminary evaluation questions
 
+
 QUESTIONS = [
+    # Category A: Factual retrieval
     {
         "id": "Q01",
-        "category": "cross_study_comparison",
-        "question": (
-            "Compare the findings of Wicherkiewicz et al. "
-            "and Wurth et al. regarding ADHD masking."
-        )
+        "category": "factual_retrieval",
+        "question": "How many participants were included in the Wicherkiewicz et al. study's final analysis?"
     },
     {
         "id": "Q02",
-        "category": "numerical_accuracy",
-        "question": (
-            "How many participants were included in "
-            "the Wicherkiewicz et al. study?"
-        )
+        "category": "factual_retrieval",
+        "question": "What was the total sample size in the Wurth et al. study?"
     },
     {
         "id": "Q03",
+        "category": "factual_retrieval",
+        "question": "What percentage of the Wurth et al. study participants were female?"
+    },
+    {
+        "id": "Q04",
+        "category": "factual_retrieval",
+        "question": "What age range was examined in the Wurth et al. study?"
+    },
+
+    # Category B: Research synthesis
+    {
+        "id": "Q05",
+        "category": "research_synthesis",
+        "question": "What are the psychological consequences of masking among women with ADHD?"
+    },
+    {
+        "id": "Q06",
+        "category": "research_synthesis",
+        "question": "Why are females with ADHD frequently underdiagnosed?"
+    },
+    {
+        "id": "Q07",
+        "category": "research_synthesis",
+        "question": "What motivates individuals with ADHD to engage in masking behaviors?"
+    },
+    {
+        "id": "Q08",
+        "category": "research_synthesis",
+        "question": "How might masking behaviors differ across social environments?"
+    },
+
+    # Category C: Cross-study comparison
+    {
+        "id": "Q09",
+        "category": "cross_study_comparison",
+        "question": "Compare the findings of Wicherkiewicz et al. and Wurth et al. regarding ADHD masking."
+    },
+    {
+        "id": "Q10",
+        "category": "cross_study_comparison",
+        "question": "Compare how Wicherkiewicz et al. and Wurth et al. examine masking and psychological well-being."
+    },
+    {
+        "id": "Q11",
+        "category": "cross_study_comparison",
+        "question": "How do the research populations and methodologies of Ai et al. and Wicherkiewicz et al. differ?"
+    },
+    {
+        "id": "Q12",
+        "category": "cross_study_comparison",
+        "question": "How do the findings of Hinshaw et al. and Wicherkiewicz et al. contribute to understanding the experiences of females with ADHD?"
+    },
+
+    # Category D: Population-specific reasoning
+    {
+        "id": "Q13",
+        "category": "population_reasoning",
+        "question": "What differences exist between ADHD masking and autistic camouflaging?"
+    },
+    {
+        "id": "Q14",
+        "category": "population_reasoning",
+        "question": "Does the Wurth et al. study establish masking prevalence specifically among women with ADHD?"
+    },
+    {
+        "id": "Q15",
+        "category": "population_reasoning",
+        "question": "What evidence links social stigma to masking among women with ADHD?"
+    },
+    {
+        "id": "Q16",
+        "category": "population_reasoning",
+        "question": "Does the Wicherkiewicz et al. study establish that masking causes depression?"
+    },
+
+    # Category E: Insufficient evidence
+    {
+        "id": "Q17",
         "category": "insufficient_evidence",
-        "question": (
-            "What percentage of women with ADHD "
-            "worldwide engage in masking?"
-        )
+        "question": "What percentage of women with ADHD worldwide engage in masking?"
+    },
+    {
+        "id": "Q18",
+        "category": "insufficient_evidence",
+        "question": "What is the exact annual economic cost of ADHD masking among women in the United States?"
+    },
+    {
+        "id": "Q19",
+        "category": "insufficient_evidence",
+        "question": "Which medication has been proven most effective at eliminating ADHD masking in women?"
+    },
+    {
+        "id": "Q20",
+        "category": "insufficient_evidence",
+        "question": "What chunk size and distance metric does MaskingLens use?"
     }
 ]
+
 
 
 # 3. Record experimental configuration
